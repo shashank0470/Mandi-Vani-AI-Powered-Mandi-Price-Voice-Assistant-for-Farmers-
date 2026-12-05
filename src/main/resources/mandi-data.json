@@ -1,0 +1,3957 @@
+{
+  "Andaman and Nicobar": {
+    "districts": {
+      "North and Middle Andaman": [
+        "Diglipur Vegetable Market (Subhashgram)"
+      ]
+    },
+    "commodities": [
+      "Amaranthus",
+      "Ashgourd",
+      "Banana",
+      "Banana - Green",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Black Gram(Urd Beans)(Whole)",
+      "Bottle gourd",
+      "Brinjal",
+      "Coconut",
+      "Coriander(Leaves)",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Ginger(Green)",
+      "Green Chilli",
+      "Green Gram(Moong)(Whole)",
+      "Lemon",
+      "Little gourd(Kundru)",
+      "Papaya(Raw)",
+      "Pumpkin",
+      "Raddish",
+      "Ridgeguard(Tori)",
+      "Snakeguard",
+      "Tender Coconut",
+      "Turmeric"
+    ]
+  },
+  "Andhra Pradesh": {
+    "districts": {
+      "Alluri Sitharama Raju": [
+        "Araku Valley APMC",
+        "Chintapally APMC",
+        "Paderu APMC"
+      ],
+      "Anakapally": [
+        "Anakapally APMC",
+        "Chodavaram APMC",
+        "Madugula APMC",
+        "Narsipatnam APMC",
+        "Payakaraopeta APMC",
+        "Yellamanchili APMC"
+      ],
+      "Ananthapuramu": [
+        "Anantapur APMC",
+        "Gooti APMC",
+        "Guntakal APMC",
+        "Kalyandurg APMC",
+        "RAYADURG APMC",
+        "Rapthadu APMC",
+        "Singanamala APMC",
+        "Tadipatri APMC",
+        "Urvakonda APMC"
+      ],
+      "Annamayya": [
+        "B.Kothakota H/Q Angallu",
+        "Lakkireddipally APMC",
+        "Madanapalli APMC",
+        "Mulakalacheruvu APMC",
+        "Piler APMC",
+        "Punganur APMC",
+        "Rayachoti APMC"
+      ],
+      "Bapatla": [
+        "Chirala APMC",
+        "Kuchinapudi APMC",
+        "Parchur APMC",
+        "Repalli APMC",
+        "Vemuru APMC"
+      ],
+      "Chittor": [
+        "Bangarupalyam APMC",
+        "Chittoor APMC",
+        "Nagari APMC",
+        "Palamaner APMC",
+        "Penumuru APMC",
+        "Rompicherla APMC",
+        "S.R.Puram APMC",
+        "V. Kota Sub-yard of AMC Palamaneru"
+      ],
+      "Dr.B.R.A.Konaseema": [
+        "Alamuru APMC",
+        "Ambajipeta APMC",
+        "Mummidivaram APMC",
+        "Nagaram APMC",
+        "Ramachandrapuram APMC",
+        "Ravulapalem (Kothapeta APMC)",
+        "Razole APMC"
+      ],
+      "East Godavari": [
+        "Anaparthy APMC",
+        "Gopalapuram APMC",
+        "Kovvur APMC",
+        "Mandapeta APMC",
+        "Nidadavolu APMC",
+        "Rajahmundry APMC",
+        "Rajanagaram APMC"
+      ],
+      "Eluru": [
+        "Bhimadole APMC",
+        "Chintalapudi APMC",
+        "Denduluru APMC",
+        "Eluru APMC",
+        "Kaikaluru APMC",
+        "Kalidindi APMC",
+        "Nuzvid APMC",
+        "Polavaram APMC",
+        "Ungatur APMC"
+      ],
+      "Guntur": [
+        "Mangalagiri APMC",
+        "Ponnur APMC",
+        "Tadikonda APMC",
+        "Tenali APMC"
+      ],
+      "Kakinada": [
+        "Jaggampet APMC",
+        "Kakinada (Urban) APMC",
+        "Karapa APMC",
+        "Peddapuram APMC",
+        "Pithapuram APMC",
+        "Prattipadu APMC",
+        "Samalkot APMC",
+        "Sampara (Kakinada Rural) APMC",
+        "Tuni APMC"
+      ],
+      "Krishna": [
+        "Divi (HQ-Avanigadda) APMC",
+        "Gannavaram APMC",
+        "Ghantsala (HQ-Kodali) APMC",
+        "Gudiwada APMC",
+        "Gudlavalleru APMC",
+        "Machilipatnam APMC",
+        "Malleswaram (HQ-Bantumili) APMC",
+        "Movva (HQ-Kuchipudi) APMC",
+        "Pamarru APMC",
+        "Pedana APMC",
+        "Penamaluru (HQ-Kankipadu) APMC",
+        "Vuyyur APMC"
+      ],
+      "Kurnool": [
+        "Adoni APMC",
+        "Alur APMC",
+        "Kodumur APMC",
+        "Kurnool APMC",
+        "Mantralayam APMC",
+        "Pattikonda APMC"
+      ],
+      "Markapuram": [
+        "Cumbum APMC",
+        "Giddalur APMC",
+        "Kanigiri APMC",
+        "Markapur APMC",
+        "Podili APMC",
+        "Yerragondapalem APMC"
+      ],
+      "NTR": [
+        "Jaggayyapeta APMC",
+        "Kanchekacherla APMC",
+        "Mylavaram APMC",
+        "Nandigama APMC",
+        "Tiruvuru APMC"
+      ],
+      "Nandyal": [
+        "Allagadda APMC",
+        "Atmakur (Nandyal District) APMC",
+        "Banaganapalli APMC",
+        "Dhone APMC",
+        "Koilkunta APMC",
+        "Nandikotkur APMC",
+        "Nandyal APMC",
+        "Panyam APMC"
+      ],
+      "Palnadu": [
+        "Chilakaluripet APMC",
+        "Gurazala APMC",
+        "Ipur APMC",
+        "Krosuru APMC",
+        "Macharla APMC",
+        "Narasaraopet APMC",
+        "Pidugurala APMC",
+        "Rajupalem APMC",
+        "Rompicherla APMC",
+        "Sattenapalli APMC",
+        "Vinukonda APMC"
+      ],
+      "Parvathipuram Manyam": [
+        "Kurupam APMC",
+        "Palakonda APMC",
+        "Parvathipuram APMC",
+        "Saluru APMC"
+      ],
+      "Polavaram": [
+        "Rampachodvaram APMC"
+      ],
+      "Prakasam": [
+        "Addanki APMC",
+        "Darsi APMC",
+        "Kandukur APMC",
+        "Kondapi APMC",
+        "Maddipadu APMC",
+        "Ongole APMC",
+        "Santhamaguluru APMC"
+      ],
+      "SPSR Nellore": [
+        "Atmakur (SPSR Nellore District) APMC",
+        "Gudur APMC",
+        "Kavali APMC",
+        "Kovur APMC",
+        "Nellore APMC",
+        "Rapur APMC",
+        "Sarvepalli APMC"
+      ],
+      "Sri Sathya Sai": [
+        "Dharmavaram APMC",
+        "Gorantla  APMC",
+        "Hindupur APMC",
+        "Kadiri APMC",
+        "Madakasira APMC",
+        "Penukonda APMC",
+        "Puttaparthi  APMC",
+        "Tenakallu APMC"
+      ],
+      "Srikakulam": [
+        "Amadalavalasa APMC",
+        "Etcherla APMC",
+        "Hiramandalam APMC",
+        "Ichapuram APMC",
+        "Jalumuru APMC",
+        "Kanchili APMC",
+        "Kothabommali APMC",
+        "Narasannapet APMC",
+        "Palasa APMC",
+        "Pathapatnam APMC",
+        "Ponduru APMC",
+        "Srikakulam APMC"
+      ],
+      "Tirupathi": [
+        "B.N.Kandriga APMC",
+        "Nagalapuram APMC",
+        "Naidupet APMC",
+        "Pakala APMC",
+        "Puttur APMC",
+        "Railway Koduru APMC",
+        "Srikalahasti APMC",
+        "Sullurpet APMC",
+        "Thiruchanur APMC",
+        "Vakadu APMC",
+        "Venkatagiri APMC"
+      ],
+      "Vijayanagaram": [
+        "Bobbili APMC",
+        "Chipurupalli APMC",
+        "Gajapathinagaram APMC",
+        "Kothavalasa APMC",
+        "Merakamudidam APMC",
+        "Pusapatirega APMC",
+        "Rajam APMC",
+        "Vijayanagaram APMC"
+      ],
+      "Visakhapatnam": [
+        "Bhimunipatnam APMC",
+        "Pendurthi APMC",
+        "Visakhapatnam APMC"
+      ],
+      "West Godavari": [
+        "Achanta APMC",
+        "Akiveedu APMC",
+        "Attili APMC",
+        "Bhimavaram APMC",
+        "Narsapuram APMC",
+        "Palakole APMC",
+        "Penugonda APMC",
+        "Tanuku APMC",
+        "Undi APMC"
+      ],
+      "YSR Kadapa": [
+        "Badvel APMC",
+        "Jammalamadugu APMC",
+        "Kadapa",
+        "Kamalapuram APMC",
+        "Mydukur APMC",
+        "Proddatur APMC",
+        "Pulivendala APMC",
+        "Rajampet APMC",
+        "Siddavatam APMC",
+        "Simhadhripuram APMC",
+        "Yerraguntla APMC"
+      ]
+    },
+    "commodities": [
+      "Bajra(Pearl Millet/Cumbu)",
+      "Banana",
+      "Bengal Gram(Gram)(Whole)",
+      "Black Gram Dal(Urd Dal)",
+      "Black Gram(Urd Beans)(Whole)",
+      "Cabbage",
+      "Cashewnuts",
+      "Castor Seed",
+      "Cauliflower",
+      "Chili Red",
+      "Cluster beans",
+      "Coconut",
+      "Cotton",
+      "Dry Chillies",
+      "Ghee",
+      "Green Chilli",
+      "Green Gram(Moong)(Whole)",
+      "Ground Nut Seed",
+      "Groundnut",
+      "Gur(Jaggery)",
+      "Jowar(Sorghum)",
+      "Lemon",
+      "Lime",
+      "Maize",
+      "Mango",
+      "Millets",
+      "Mousambi(Sweet Lime)",
+      "Onion",
+      "Paddy(Common)",
+      "Paddy(Fine/Superfine/Grade A)",
+      "Papaya",
+      "Potato",
+      "Prawn",
+      "Ragi(Finger Millet)",
+      "Red gram/Arhar/Tur(whole)",
+      "Rice",
+      "Rice(Fine/Superfine/Grade A)",
+      "Sesamum(Sesame,Gingelly,Til)",
+      "Tamarind Fruit",
+      "Tomato",
+      "Turmeric",
+      "Wood"
+    ]
+  },
+  "Assam": {
+    "districts": {
+      "Cachar": [
+        "Fatakbazar APMC"
+      ],
+      "Hailakandi": [
+        "Harbartganj Daily Market APMC"
+      ],
+      "Kamrup": [
+        "Fancy Bazaar APMC",
+        "Pamohi(Garchuk) APMC",
+        "Uparhali Pmy APMC"
+      ],
+      "Nagaon": [
+        "Dhing APMC",
+        "Doomdumia APMC"
+      ],
+      "Sonitpur": [
+        "Dhekiajuli APMC"
+      ],
+      "Tinsukia": [
+        "Tinsukia Market"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Ashgourd",
+      "Beans",
+      "Beaten Rice",
+      "Beetroot",
+      "Betelnuts",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Corriander seed",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Cummin Seed(Jeera)",
+      "Dry Chillies",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Green Chilli",
+      "Green Gram Dal(Moong Dal)",
+      "Green Peas",
+      "Knool Khol",
+      "Lentil(Masur)(Whole)",
+      "Little gourd(Kundru)",
+      "Maida Atta",
+      "Mustard Oil",
+      "Onion",
+      "Other green and fresh vegetables",
+      "Papaya(Raw)",
+      "Pointed gourd(Parval)",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Red gram split/Arhar dal/Tur dal",
+      "Rice(Fine/Superfine/Grade A)",
+      "Ridgeguard(Tori)",
+      "Sem",
+      "Sponge gourd",
+      "Squash(Chappal Kadoo)",
+      "Sugar",
+      "Taro (Arvi) Stem",
+      "Tomato",
+      "Turmeric(raw)",
+      "Wheat Atta"
+    ]
+  },
+  "Bihar": {
+    "districts": {
+      "Aurangabad": [
+        "Aurangabad APMC",
+        "Daunagar APMC"
+      ],
+      "Banka": [
+        "Amarpur APMC",
+        "Barahat APMC"
+      ],
+      "Begusarai": [
+        "Balliah APMC"
+      ],
+      "Bhagalpur": [
+        "Bihpur APMC"
+      ],
+      "Bhojpur": [
+        "Aarah APMC",
+        "Bihiya APMC"
+      ],
+      "Buxar": [
+        "Buxur APMC"
+      ],
+      "Darbhanga": [
+        "Darbhanga APMC"
+      ],
+      "East Champaran/ Motihari": [
+        "Madhuban APMC",
+        "Raxaul APMC"
+      ],
+      "Kaimur/Bhabhua": [
+        "Kaimur APMC",
+        "Mohana APMC"
+      ],
+      "Khagaria": [
+        "Khagaria APMC"
+      ],
+      "Muzaffarpur": [
+        "Bhagwanpur Mandi APMC"
+      ],
+      "Rohtas": [
+        "Kochas (Balthari) APMC",
+        "Natwar APMC"
+      ],
+      "Samastipur": [
+        "Tajpur APMC"
+      ],
+      "Siwan": [
+        "Maharjganj APMC"
+      ],
+      "Supaul": [
+        "Birpur APMC",
+        "Supaul APMC"
+      ],
+      "Vaishali": [
+        "Hajipur APMC"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Carrot",
+      "Cauliflower",
+      "Garlic",
+      "Green Chilli",
+      "Onion",
+      "Orange",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Spinach",
+      "Tomato",
+      "Wheat"
+    ]
+  },
+  "Chandigarh": {
+    "districts": {
+      "Chandigarh": [
+        "Chandigarh (Grain/F&V) APMC"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Chikoos(Sapota)",
+      "Grapes",
+      "Mousambi(Sweet Lime)",
+      "Onion",
+      "Orange",
+      "Pomegranate",
+      "Potato",
+      "Water Melon"
+    ]
+  },
+  "Chattisgarh": {
+    "districts": {
+      "Balod": [
+        "Balod APMC",
+        "Dondi APMC",
+        "Dondilohara APMC",
+        "Gurur APMC"
+      ],
+      "Balodabazar": [
+        "Kasdol APMC"
+      ],
+      "Bijapur": [
+        "Bharamgarh APMC",
+        "Bhopalpattnam APMC",
+        "Bijapur APMC"
+      ],
+      "Durg": [
+        "Durg APMC"
+      ],
+      "Gourela Pendra Marwahi": [
+        "Pendraroad APMC"
+      ],
+      "Kanker": [
+        "Amoda APMC",
+        "Bardewri APMC",
+        "Charama APMC",
+        "Dudhawa APMC",
+        "KRISHI UPAJ MANDI SAMITI (APMC) KANKER",
+        "Korar APMC",
+        "Lakhanpuri APMC",
+        "Narharpur APMC",
+        "Sambalpur APMC",
+        "Sarona APMC",
+        "UPMANDI  BHANUPRATAPPUR  APMC"
+      ],
+      "Khairagarh Chhuikhadan Gandai": [
+        "Gandai APMC",
+        "Kheragarh APMC"
+      ],
+      "Kondagaon": [
+        "Dhanora APMC",
+        "Keshkal APMC",
+        "Vishrampur APMC"
+      ],
+      "Koriya": [
+        "Baikunthpur APMC"
+      ],
+      "Manendragarh Chirmiri Bhartpur": [
+        "Manendragarh APMC"
+      ],
+      "Raigarh": [
+        "Gharghoda APMC"
+      ],
+      "Raipur": [
+        "Abhanpur APMC"
+      ],
+      "Rajnandgaon": [
+        "Rajnandgaon APMC"
+      ],
+      "Sakti": [
+        "Hasoad APMC"
+      ],
+      "Surajpur": [
+        "Surajpur APMC"
+      ]
+    },
+    "commodities": [
+      "Amaranthus",
+      "Apple",
+      "Ashgourd",
+      "Bamboo",
+      "Banana",
+      "Beans",
+      "Beetroot",
+      "Ber(Zizyphus/Borehannu)",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Carrot",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Chilly Capsicum",
+      "Cluster beans",
+      "Cowpea(Veg)",
+      "Custard Apple(Sharifa)",
+      "Green Chilli",
+      "Guava",
+      "Jack Fruit(Ripe)",
+      "Knool Khol",
+      "Lemon",
+      "Little gourd(Kundru)",
+      "Mahua",
+      "Maize",
+      "Mousambi(Sweet Lime)",
+      "Onion",
+      "Orange",
+      "Paddy(Common)",
+      "Papaya",
+      "Peas(Dry)",
+      "Pointed gourd(Parval)",
+      "Pomegranate",
+      "Potato",
+      "Raddish",
+      "Soyabean",
+      "Spinach",
+      "Squash(Chappal Kadoo)",
+      "Sweet Potato",
+      "Tinda",
+      "Tomato",
+      "Wheat",
+      "White Muesli",
+      "Yam"
+    ]
+  },
+  "Goa": {
+    "districts": {
+      "North Goa": [
+        "Mapusa APMC"
+      ]
+    },
+    "commodities": [
+      "Arecanut(Betelnut/Supari)",
+      "Banana",
+      "Copra",
+      "Green Chilli",
+      "Marigold(loose)",
+      "Mousambi(Sweet Lime)",
+      "Onion",
+      "Orange",
+      "Papaya",
+      "Pineapple",
+      "Potato",
+      "Water Melon"
+    ]
+  },
+  "Gujarat": {
+    "districts": {
+      "Ahmedabad": [
+        "Ahmedabad APMC",
+        "Ahmedabad(Chimanbhai Patal Market Vasana) APMC",
+        "Dhandhuka APMC",
+        "Dholka APMC",
+        "Sanad APMC",
+        "Viramgam APMC"
+      ],
+      "Amreli": [
+        "APMC Bagasara",
+        "Babra APMC",
+        "Damnagar APMC",
+        "Dhari APMC",
+        "Rajula APMC",
+        "The Agricultural Produce Market Committee-Amreli"
+      ],
+      "Anand": [
+        "Anand(Veg,Yard,Anand) APMC",
+        "Khambhat(Grain Market) APMC",
+        "Khambhat(Veg Yard Khambhat) APMC",
+        "Tarapur APMC",
+        "Umreth APMC"
+      ],
+      "Banaskanth": [
+        "Bhabhar APMC",
+        "Deesa APMC",
+        "Deesa (Bhildi) APMC",
+        "Deesa(Deesa Veg Yard) APMC",
+        "Dhanera APMC",
+        "Diyodar APMC",
+        "Lakhani APMC",
+        "Palanpur APMC",
+        "Thara APMC",
+        "Thara(Shihori) APMC",
+        "Tharad APMC",
+        "Tharad(Rah) APMC",
+        "Vadgam APMC"
+      ],
+      "Bharuch": [
+        "Ankleshwar APMC",
+        "Bharuch APMC"
+      ],
+      "Bhavnagar": [
+        "Bhavnagar APMC",
+        "Mahuva(Station Road) APMC",
+        "Taleja APMC"
+      ],
+      "Chhota Udaipur": [
+        "Bodeliu APMC"
+      ],
+      "Dahod": [
+        "Dahod APMC",
+        "Dahod(Veg. Market) APMC",
+        "Davgadbaria(Piplod) APMC",
+        "Devgadhbaria APMC",
+        "Zalod(Sanjeli) APMC"
+      ],
+      "Gandhinagar": [
+        "Dehgam APMC",
+        "Dehgam(Rekhiyal) APMC",
+        "Kalol APMC",
+        "Kalol(Veg,Market,Kalol) APMC",
+        "Mansa APMC",
+        "Mansa(Manas Veg Yard) APMC"
+      ],
+      "Gir Somnath": [
+        "Kodinar APMC",
+        "Una APMC"
+      ],
+      "Jamnagar": [
+        "Dhrol APMC",
+        "Jam Jodhpur APMC",
+        "Jamnagar APMC",
+        "Kalawad APMC"
+      ],
+      "Junagarh": [
+        "Junagadh APMC",
+        "Manavdar APMC"
+      ],
+      "Kachchh": [
+        "Anjar APMC",
+        "Bhuj APMC",
+        "Rapar APMC"
+      ],
+      "Kheda": [
+        "Kapadvanj APMC",
+        "Nadiad APMC",
+        "Nadiyad(Chaklasi) APMC",
+        "Nadiyad(Piplag) APMC"
+      ],
+      "Mehsana": [
+        "Kadi APMC",
+        "Kadi(Kadi cotton Yard) APMC",
+        "Mehsana APMC",
+        "Mehsana(Jornang) APMC",
+        "Mehsana(Mehsana Veg) APMC",
+        "Unava APMC",
+        "Unjha APMC",
+        "Vijapur APMC",
+        "Vijapur(Gojjariya) APMC",
+        "Vijapur(Kukarvada) APMC",
+        "Vijapur(Vegetable) APMC",
+        "Visnagar APMC"
+      ],
+      "Morbi": [
+        "APMC HALVAD",
+        "Morbi APMC",
+        "Vankaner APMC"
+      ],
+      "Narmada": [
+        "Rajpipla APMC"
+      ],
+      "Navsari": [
+        "Bilimora APMC",
+        "Navsari APMC"
+      ],
+      "Panchmahals": [
+        "Godhra APMC",
+        "Godhra Kakanpur APMC",
+        "Godhra(Timbaroad) APMC",
+        "Morva Hafad APMC"
+      ],
+      "Patan": [
+        "Chansama APMC",
+        "Harij APMC",
+        "Radhanpur APMC",
+        "Sami APMC",
+        "Siddhpur APMC"
+      ],
+      "Porbandar": [
+        "Porbandar APMC"
+      ],
+      "Rajkot": [
+        "Dhoraji APMC",
+        "Gondal(Veg.market Gondal) APMC",
+        "JASDAN APMC",
+        "Jasdan(Vichhiya) APMC",
+        "Jetpur(Dist.Rajkot) APMC",
+        "Rajkot APMC",
+        "Rajkot(Veg.Sub Yard) APMC"
+      ],
+      "Sabarkantha": [
+        "Bhiloda APMC",
+        "Himatnagar APMC",
+        "Himatnagar(Veg.Market Himatnagar) APMC",
+        "Meghraj APMC",
+        "Talod APMC",
+        "Vadali APMC"
+      ],
+      "Surat": [
+        "Bardoli(Kadod) APMC",
+        "Mahuva(Anaval) APMC",
+        "Songadh APMC",
+        "Songadh(Badarpada) APMC",
+        "Songadh(Umrada) APMC",
+        "Uchhal APMC",
+        "Vyra APMC"
+      ],
+      "Surendranagar": [
+        "Chotila APMC",
+        "Dasada Patadi APMC",
+        "Dhragradhra APMC",
+        "Lakhtar APMC",
+        "Vadhvan APMC"
+      ],
+      "Vadodara(Baroda)": [
+        "Vadodara(Sayajipura) APMC",
+        "Vagodiya APMC"
+      ],
+      "Valsad": [
+        "Chikli(Khorgam) APMC",
+        "Valsad APMC"
+      ]
+    },
+    "commodities": [
+      "Ajwan",
+      "Apple",
+      "Bajra(Pearl Millet/Cumbu)",
+      "Banana",
+      "Banana - Green",
+      "Beans",
+      "Beetroot",
+      "Bengal Gram(Gram)(Whole)",
+      "Ber(Zizyphus/Borehannu)",
+      "Bhindi(Ladies Finger)",
+      "Big Gram",
+      "Bitter gourd",
+      "Black Gram(Urd Beans)(Whole)",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Castor Seed",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Chili Red",
+      "Cluster beans",
+      "Coriander(Leaves)",
+      "Corriander seed",
+      "Cotton",
+      "Cotton Seed",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Cummin Seed(Jeera)",
+      "Drumstick",
+      "Dry Chillies",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "Field Pea",
+      "Foxtail Millet(Navane)",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Gram Raw(Chholia)",
+      "Grapes",
+      "Green Chilli",
+      "Green Gram(Moong)(Whole)",
+      "Ground Nut Seed",
+      "Groundnut",
+      "Groundnut(Split)",
+      "Guar",
+      "Guar Seed(Cluster Beans Seed)",
+      "Guava",
+      "Isabgul(Psyllium)",
+      "Jowar(Sorghum)",
+      "Kabuli Chana(Chickpeas-White)",
+      "Kulthi(Horse Gram)",
+      "Lemon",
+      "Little gourd(Kundru)",
+      "Long Melon(Kakri)",
+      "Maize",
+      "Mango(Raw-Ripe)",
+      "Mataki",
+      "Methi Seeds",
+      "Methi(Leaves)",
+      "Mint(Pudina)",
+      "Moath Dal",
+      "Mousambi(Sweet Lime)",
+      "Mustard",
+      "Onion",
+      "Onion Green",
+      "Orange",
+      "Other Pulses",
+      "Paddy(Common)",
+      "Paddy(Fine/Superfine/Grade A)",
+      "Papaya",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
+      "Pegeon Pea(Arhar Fali)",
+      "Pineapple",
+      "Pointed gourd(Parval)",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Rajgir",
+      "Red gram/Arhar/Tur(whole)",
+      "Rice",
+      "Ridgeguard(Tori)",
+      "Seetapal",
+      "Sesamum(Sesame,Gingelly,Til)",
+      "Soanf",
+      "Soyabean",
+      "Spinach",
+      "Sponge gourd",
+      "Surat Beans(Papadi)",
+      "Suva(Dill Seed)",
+      "Sweet Potato",
+      "Tender Coconut",
+      "Tinda",
+      "Tomato",
+      "Turmeric(raw)",
+      "Water Melon",
+      "Wheat",
+      "Yam(Ratalu)"
+    ]
+  },
+  "Haryana": {
+    "districts": {
+      "Ambala": [
+        "Ambala Cantt. APMC",
+        "Naraingarh APMC",
+        "Shahzadpur APMC"
+      ],
+      "Faridabad": [
+        "Ballabhgarh APMC",
+        "Faridabad APMC",
+        "New Grain Market , Faridabad APMC"
+      ],
+      "Fatehabad": [
+        "Fatehabad APMC",
+        "Jakhal APMC"
+      ],
+      "Gurgaon": [
+        "Farukh Nagar APMC",
+        "Pataudi APMC"
+      ],
+      "Hissar": [
+        "Barwala(Hisar) APMC",
+        "Hansi APMC",
+        "Hissar APMC"
+      ],
+      "Jhajar": [
+        "Bahadurgarh APMC",
+        "Beri APMC"
+      ],
+      "Jind": [
+        "Narwana APMC",
+        "Pillukhera APMC",
+        "Safidon APMC",
+        "Uchana APMC"
+      ],
+      "Kaithal": [
+        "Dhand APMC",
+        "Pai APMC",
+        "Siwan APMC"
+      ],
+      "Karnal": [
+        "Asandh APMC",
+        "Gharaunda APMC"
+      ],
+      "Kurukshetra": [
+        "Babain APMC",
+        "Ladwa APMC",
+        "Pehowa APMC",
+        "Shahabad APMC"
+      ],
+      "Mahendragarh-Narnaul": [
+        "Narnaul APMC"
+      ],
+      "Mewat": [
+        "FerozpurZirkha(Nagina) APMC",
+        "Punhana APMC"
+      ],
+      "Panchkula": [
+        "Barwala APMC",
+        "New Grain Market , Panchkula APMC",
+        "Panchkul(Kalka) APMC",
+        "Raipur Rani APMC"
+      ],
+      "Panipat": [
+        "Madlauda APMC"
+      ],
+      "Rewari": [
+        "Kosli APMC",
+        "Rewari APMC"
+      ],
+      "Rohtak": [
+        "Meham",
+        "Rohtak APMC",
+        "Rohtak(Kalanaur) APMC"
+      ],
+      "Sonipat": [
+        "Ganaur APMC",
+        "Gohana APMC",
+        "Kharkhoda APMC",
+        "Sonepat APMC"
+      ],
+      "Yamuna Nagar": [
+        "Jagadhri APMC",
+        "Mustafabad APMC",
+        "Yamuna Nagar APMC"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Bajra(Pearl Millet/Cumbu)",
+      "Banana",
+      "Beetroot",
+      "Ber(Zizyphus/Borehannu)",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Cluster beans",
+      "Colacasia",
+      "Coriander(Leaves)",
+      "Cotton",
+      "Cucumbar(Kheera)",
+      "Dry Fodder",
+      "Garlic",
+      "Ginger(Dry)",
+      "Ginger(Green)",
+      "Grapes",
+      "Green Chilli",
+      "Green Fodder",
+      "Groundnut",
+      "Guar",
+      "Guava",
+      "Karbuja(Musk Melon)",
+      "Kinnow",
+      "Leafy Vegetable",
+      "Lemon",
+      "Methi(Leaves)",
+      "Mousambi(Sweet Lime)",
+      "Onion",
+      "Onion Green",
+      "Orange",
+      "Paddy(Basmati)",
+      "Paddy(Common)",
+      "Papaya",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
+      "Pineapple",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Spinach",
+      "Squash(Chappal Kadoo)",
+      "Sweet Potato",
+      "Tender Coconut",
+      "Tinda",
+      "Tomato",
+      "Turnip",
+      "Water Melon",
+      "Yam(Ratalu)"
+    ]
+  },
+  "Himachal Pradesh": {
+    "districts": {
+      "Bilaspur": [
+        "PMY Bilaspur"
+      ],
+      "Chamba": [
+        "PMY Chamba"
+      ],
+      "Hamirpur": [
+        "PMY Hamirpur",
+        "SMY Nadaun"
+      ],
+      "Kangra": [
+        "PMY Kangra",
+        "SMY Baijnath",
+        "SMY Dharamshala",
+        "SMY Jaisinghpur",
+        "SMY Jwalaji",
+        "SMY Nagrota Bagwan",
+        "SMY Palampur"
+      ],
+      "Kullu": [
+        "PMY Kullu"
+      ],
+      "Mandi": [
+        "SMY Dhanotu"
+      ],
+      "Shimla": [
+        "PMY Dhalli Shimla",
+        "SMY Nerwa"
+      ],
+      "Solan": [
+        "PMY Kather Solan",
+        "SMY Nalagarh"
+      ],
+      "Una": [
+        "SMY Takarla"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Banana",
+      "Beetroot",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Colacasia",
+      "Coriander(Leaves)",
+      "Cucumbar(Kheera)",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Grapes",
+      "Green Chilli",
+      "Guava",
+      "Indian Colza(Sarson)",
+      "Kinnow",
+      "Leafy Vegetable",
+      "Lemon",
+      "Methi(Leaves)",
+      "Mousambi(Sweet Lime)",
+      "Mushroom",
+      "Onion",
+      "Orange",
+      "Papaya",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
+      "Persimon(Japani Fal)",
+      "Pineapple",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Spinach",
+      "Squash(Chappal Kadoo)",
+      "Tomato",
+      "Turnip"
+    ]
+  },
+  "Jammu and Kashmir": {
+    "districts": {
+      "Baramulla": [
+        "Sopore (Nowpora) (F&V)"
+      ],
+      "Jammu": [
+        "MAC F&V Market Narwal Jammu"
+      ],
+      "Kathua": [
+        "Kathua (F&V)"
+      ],
+      "Kulgam": [
+        "Kulgam (F&V)"
+      ],
+      "Kupwara": [
+        "Bumhama Kupwara (F&V)",
+        "Handwara Kupwara (F&V)"
+      ],
+      "Pulwama": [
+        "Pachar Pulwama (F&V)",
+        "Prichoo Pulwama (F&V)"
+      ],
+      "Shopian": [
+        "APMC/MAC Shopian"
+      ],
+      "Srinagar": [
+        "Parimpore Srinagar (F&V)"
+      ],
+      "Udhampur": [
+        "Fruit and Vegetable Market Udhampur"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Banana",
+      "Beetroot",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Colacasia",
+      "Coriander(Leaves)",
+      "Cucumbar(Kheera)",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Green Chilli",
+      "Guava",
+      "Indian Beans(Seam)",
+      "Karbuja(Musk Melon)",
+      "Kinnow",
+      "Knool Khol",
+      "Lemon",
+      "Little gourd(Kundru)",
+      "Mousambi(Sweet Lime)",
+      "Mushroom",
+      "Onion",
+      "Orange",
+      "Papaya",
+      "Pear(Marasebu)",
+      "Peas Wet",
+      "Pineapple",
+      "Plum",
+      "Pointed gourd(Parval)",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Ridgeguard(Tori)",
+      "Round gourd",
+      "Spinach",
+      "Tender Coconut",
+      "Tinda",
+      "Tomato",
+      "Turnip",
+      "Walnut",
+      "Water Melon"
+    ]
+  },
+  "Karnataka": {
+    "districts": {
+      "Bagalkot": [
+        "Bagalkot APMC",
+        "Bilagi APMC",
+        "Hungund APMC",
+        "Mudhol APMC"
+      ],
+      "Belagavi": [
+        "Belgaum APMC",
+        "Kudchi APMC"
+      ],
+      "Bellary": [
+        "Ballari APMC"
+      ],
+      "Bengaluru": [
+        "Bengaluru APMC",
+        "Binny Mill (FF&V) Bengaluru APMC"
+      ],
+      "Bengaluru Rural": [
+        "Doddaballapur APMC",
+        "Hoskote APMC"
+      ],
+      "Bengaluru South": [
+        "Ramanagara APMC"
+      ],
+      "Bidar": [
+        "Basava Kalayana APMC",
+        "Bidar APMC"
+      ],
+      "Chikkaballapur": [
+        "Bagepalli APMC"
+      ],
+      "Chikkamagaluru": [
+        "Kadur APMC"
+      ],
+      "Chitradurga": [
+        "Hiriyur APMC",
+        "Holalkere APMC"
+      ],
+      "Dakshina Kannada": [
+        "Bantwala APMC"
+      ],
+      "Davangere": [
+        "Davangere APMC",
+        "Honnali APMC",
+        "Jagalur APMC"
+      ],
+      "Dharwad": [
+        "APMC Hubballi"
+      ],
+      "Gadag": [
+        "Laxmeshwar APMC"
+      ],
+      "Haveri": [
+        "Hanagal APMC",
+        "Ranebennur APMC"
+      ],
+      "Kalaburagi": [
+        "Chincholi APMC",
+        "Kalaburagi APMC"
+      ],
+      "Kodagu": [
+        "Gonikappal APMC",
+        "Madikeri APMC",
+        "Somvarpet APMC"
+      ],
+      "Kolar": [
+        "Bangarpet APMC",
+        "Malur APMC",
+        "Srinivasapur APMC"
+      ],
+      "Koppal": [
+        "Gangavathi APMC",
+        "Kanakagiri APMC",
+        "Kustagi APMC"
+      ],
+      "Mandya": [
+        "Mandya APMC",
+        "Pandavapura APMC"
+      ],
+      "Mysuru": [
+        "Mysuru APMC",
+        "Nanjangud APMC"
+      ],
+      "Raichur": [
+        "Lingasugur APMC",
+        "Raichur APMC",
+        "Sindhanur APMC"
+      ],
+      "Shivamogga": [
+        "Shikaripura APMC"
+      ],
+      "Tumakuru": [
+        "Madhugiri APMC"
+      ],
+      "Udupi": [
+        "Kundapura APMC",
+        "Udupi APMC"
+      ],
+      "Uttara Kannada": [
+        "Haliyala APMC",
+        "Honnavar APMC",
+        "Yellapur APMC"
+      ],
+      "Vijayanagara": [
+        "H.B. Halli APMC",
+        "Kottur APMC"
+      ],
+      "Vijayapura": [
+        "Talikot APMC"
+      ]
+    },
+    "commodities": [
+      "Alasande Gram",
+      "Alsandikai",
+      "Apple",
+      "Arecanut(Betelnut/Supari)",
+      "Avare Dal",
+      "Bajra(Pearl Millet/Cumbu)",
+      "Banana",
+      "Banana - Green",
+      "Barley(Jau)",
+      "Beans",
+      "Beetroot",
+      "Bengal Gram Dal(Chana Dal)",
+      "Bengal Gram(Gram)(Whole)",
+      "Bitter gourd",
+      "Black Gram Dal(Urd Dal)",
+      "Black Gram(Urd Beans)(Whole)",
+      "Black pepper",
+      "Borehannu",
+      "Bottle gourd",
+      "Brinjal",
+      "Bunch Beans",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chapparad Avare",
+      "Chennangi Dal",
+      "Chikoos(Sapota)",
+      "Chilly Capsicum",
+      "Coconut",
+      "Copra",
+      "Corriander seed",
+      "Cotton",
+      "Cowpea(Lobia/Karamani)",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Drumstick",
+      "Dry Chillies",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "Foxtail Millet(Navane)",
+      "Garlic",
+      "Ginger(Green)",
+      "Grapes",
+      "Green Avare(W)",
+      "Green Chilli",
+      "Green Gram Dal(Moong Dal)",
+      "Green Gram(Moong)(Whole)",
+      "Ground Nut Seed",
+      "Groundnut",
+      "Guava",
+      "Gur(Jaggery)",
+      "Jowar(Sorghum)",
+      "Karbuja(Musk Melon)",
+      "Knool Khol",
+      "Kulthi(Horse Gram)",
+      "Ladies Finger",
+      "Lime",
+      "Lint",
+      "Maize",
+      "Methi Seeds",
+      "Mousambi(Sweet Lime)",
+      "Mustard",
+      "Onion",
+      "Orange",
+      "Paddy(Common)",
+      "Papaya",
+      "Peas Wet",
+      "Pineapple",
+      "Pomegranate",
+      "Potato",
+      "Raddish",
+      "Ragi(Finger Millet)",
+      "Red gram split/Arhar dal/Tur dal",
+      "Red gram/Arhar/Tur(whole)",
+      "Rice",
+      "Ridgeguard(Tori)",
+      "Safflower",
+      "Sajje",
+      "Seemebadnekai",
+      "Seetapal",
+      "Sesamum(Sesame,Gingelly,Til)",
+      "Snakeguard",
+      "Soyabean",
+      "Sunflower/Sunflower Seed",
+      "Sweet Potato",
+      "Sweet Pumpkin",
+      "Tamarind Fruit",
+      "Tender Coconut",
+      "Thogrikai",
+      "Thondekai",
+      "Tomato",
+      "Water Melon",
+      "Wheat",
+      "White Pumpkin"
+    ]
+  },
+  "Keralam": {
+    "districts": {
+      "Alappuzha": [
+        "Aroor Market",
+        "Chengannur Market",
+        "Cherthala Market",
+        "Harippad Market",
+        "Kayamkulam Market",
+        "Mannar Market"
+      ],
+      "Ernakulam": [
+        "ARWM Muvattupuzha",
+        "Edackattuvayal  VFPCK Market",
+        "Ernakulam Market",
+        "Kanjoor VFPCK Market",
+        "Kurumassery VFPCK Market",
+        "Mookkannur  VFPCK Market",
+        "North Paravur Market",
+        "Perumbavoor Market",
+        "Thrippunithura Market"
+      ],
+      "Kannur": [
+        "Chavassery VFPCK Market",
+        "Payyannur Market",
+        "Taliparamba Market",
+        "Thalasserry Market"
+      ],
+      "Kollam": [
+        "Kadakkal  VFPCK Market",
+        "Kollam Market",
+        "Sasthamkotta Market"
+      ],
+      "Kottayam": [
+        "Aymanam VFPCK Market",
+        "Ettumanoor Market",
+        "Mutholy  VFPCK Market",
+        "Vakathanam VFPCK Market"
+      ],
+      "Kozhikode(Calicut)": [
+        "Kallachi Market",
+        "Mukkom Market",
+        "Quilandy Market",
+        "Thamarassery Market"
+      ],
+      "Malappuram": [
+        "Angadippuram VFPCK Market",
+        "Elamkulam VFPCK Market",
+        "Kalikavu VFPCK Market",
+        "Kodakkad  VFPCK Market",
+        "Koorad Wandoor VFPCK Market",
+        "Manjeri Market",
+        "Pallikkal VFPCK Market",
+        "Perinthalmanna Market",
+        "Thiruvali  VFPCK Market",
+        "Vazhayur VFPCK Market"
+      ],
+      "Palakad": [
+        "Agali VFPCK Market",
+        "Alenellur  VFPCK Market",
+        "Kollengode Market",
+        "Palakkad Market",
+        "Vadakkenchery Market"
+      ],
+      "Pathanamthitta": [
+        "Enadimangalam VFPCK Market",
+        "Pallikkal  VFPCK Market",
+        "Thengamam VFPCK Market"
+      ],
+      "Thirssur": [
+        "Amballur  VFPCK Market",
+        "Chavakkad Market",
+        "Karalam VFPCK Market",
+        "Kuzhur  VFPCK Market",
+        "Mattathur VFPCK Market",
+        "Pazhayannur VFPCK Market",
+        "Thottippal VFPCK Market",
+        "Thrissur Market"
+      ],
+      "Thiruvananthapuram": [
+        "Aralamoodu Market",
+        "Attingal Market",
+        "Chala Market",
+        "Kovilnada  VFPCK Market",
+        "Neyyatinkara Market",
+        "Pappanchani VFPCK Market"
+      ],
+      "Wayanad": [
+        "Kalpetta Market",
+        "Mananthavady Market",
+        "Pulpally Market",
+        "Sultan bathery Market"
+      ]
+    },
+    "commodities": [
+      "Alsandikai",
+      "Amaranthus",
+      "Amla(Nelli Kai)",
+      "Amranthas Red",
+      "Apple",
+      "Arecanut(Betelnut/Supari)",
+      "Ashgourd",
+      "Banana",
+      "Banana - Green",
+      "Beetroot",
+      "Bengal Gram(Gram)(Whole)",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Black Gram(Urd Beans)(Whole)",
+      "Black pepper",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chili Red",
+      "Cluster beans",
+      "Cocoa",
+      "Coconut",
+      "Coconut Oil",
+      "Coconut Seed",
+      "Coffee",
+      "Colacasia",
+      "Copra",
+      "Coriander(Leaves)",
+      "Cowpea(Lobia/Karamani)",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Drumstick",
+      "Duster Beans",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "Field Pea",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Grapes",
+      "Green Avare(W)",
+      "Green Chilli",
+      "Green Gram(Moong)(Whole)",
+      "Green Peas",
+      "Indian Beans(Seam)",
+      "Kabuli Chana(Chickpeas-White)",
+      "Lemon",
+      "Lime",
+      "Little gourd(Kundru)",
+      "Long Melon(Kakri)",
+      "Mango(Raw-Ripe)",
+      "Mint(Pudina)",
+      "Mousambi(Sweet Lime)",
+      "Mushroom",
+      "Onion",
+      "Orange",
+      "Paddy(Common)",
+      "Pineapple",
+      "Potato",
+      "Pumpkin",
+      "Red gram/Arhar/Tur(whole)",
+      "Rice",
+      "Ridgeguard(Tori)",
+      "Rubber",
+      "Seemebadnekai",
+      "Snakeguard",
+      "Sweet Potato",
+      "Tapioca",
+      "Tomato",
+      "Water Melon",
+      "Yam(Ratalu)"
+    ]
+  },
+  "Madhya Pradesh": {
+    "districts": {
+      "Agar Malwa": [
+        "Agar(F&V) APMC",
+        "Soyatkalan APMC",
+        "Susner APMC"
+      ],
+      "Alirajpur": [
+        "Alirajpur APMC",
+        "Jobat APMC"
+      ],
+      "Anupur": [
+        "Anuppur APMC"
+      ],
+      "Ashoknagar": [
+        "Ashoknagar APMC",
+        "Chanderi APMC",
+        "Isagarh APMC",
+        "Mungawali APMC"
+      ],
+      "Badwani": [
+        "Anjad APMC",
+        "Badwani APMC",
+        "Khetia APMC",
+        "Sendhwa APMC",
+        "Sendhwa(F&V) APMC"
+      ],
+      "Balaghat": [
+        "Balaghat APMC",
+        "Katangi APMC",
+        "Mohgaon APMC",
+        "Varaseoni APMC"
+      ],
+      "Betul": [
+        "Betul APMC",
+        "Betul(F&V) APMC",
+        "Bhensdehi APMC",
+        "Multai APMC"
+      ],
+      "Bhind": [
+        "Alampur APMC",
+        "Bhind APMC",
+        "Gohad APMC",
+        "Lahar APMC"
+      ],
+      "Bhopal": [
+        "Berasia APMC",
+        "Bhopal APMC"
+      ],
+      "Burhanpur": [
+        "Burhanpur APMC"
+      ],
+      "Chhatarpur": [
+        "Badamalhera APMC",
+        "Bijawar APMC",
+        "Chhatarpur APMC",
+        "Harpalpur APMC",
+        "LavKush Nagar(Laundi) APMC"
+      ],
+      "Chhindwara": [
+        "Amarwda APMC",
+        "Chaurai APMC",
+        "Chhindwara APMC"
+      ],
+      "Damoh": [
+        "Damoh APMC",
+        "Hata APMC",
+        "Javera APMC"
+      ],
+      "Datia": [
+        "Datia APMC",
+        "Sevda APMC"
+      ],
+      "Dewas": [
+        "Bagli APMC",
+        "Dewas APMC",
+        "Dewas(F&V) APMC",
+        "Haatpipliya APMC",
+        "Kannod APMC",
+        "Khategaon APMC",
+        "Loharda APMC",
+        "Sonkatch APMC"
+      ],
+      "Dhar": [
+        "Badnawar APMC",
+        "Dhamnod APMC",
+        "Dhar APMC",
+        "Gandhwani APMC",
+        "Kukshi APMC",
+        "Manawar APMC",
+        "Rajgarh APMC"
+      ],
+      "Dindori": [
+        "Dindori APMC",
+        "Gorakhpur APMC",
+        "Shahpura Niwas APMC"
+      ],
+      "Guna": [
+        "Aron APMC",
+        "Binaganj APMC",
+        "Guna APMC",
+        "Kumbhraj APMC",
+        "Maksudangarh APMC",
+        "Raghogarh APMC"
+      ],
+      "Gwalior": [
+        "Bhitarwar APMC",
+        "Dabra APMC",
+        "Lashkar APMC"
+      ],
+      "Harda": [
+        "Harda APMC",
+        "Harda(F&V) APMC",
+        "Khirkiya APMC",
+        "Sirali APMC",
+        "Sirali(F&V) APMC",
+        "Timarni APMC"
+      ],
+      "Indore": [
+        "Gautampura APMC",
+        "Indore APMC",
+        "Indore(F&V) APMC",
+        "Mhow (Ambedkar Nagar) APMC",
+        "Sanwer APMC"
+      ],
+      "Jabalpur": [
+        "Jabalpur APMC",
+        "Paatan APMC",
+        "Sehora APMC",
+        "Shahpura Bhitoni (F&V) APMC"
+      ],
+      "Jhabua": [
+        "Jhabua APMC",
+        "Petlawad APMC",
+        "Thandla APMC"
+      ],
+      "Katni": [
+        "Katni APMC"
+      ],
+      "Khandwa": [
+        "Harsood APMC",
+        "Khandwa APMC",
+        "Mundi APMC",
+        "Pandhana APMC"
+      ],
+      "Khargone": [
+        "Badwaha (F&V) APMC",
+        "Badwaha APMC",
+        "Bedia APMC",
+        "Bhikangaon APMC",
+        "Karhi APMC",
+        "Kasrawad APMC",
+        "Khargone APMC",
+        "Sanawad APMC",
+        "Segaon APMC"
+      ],
+      "Maihar": [
+        "Amarpatan APMC",
+        "Maihar APMC"
+      ],
+      "Mandla": [
+        "Krishi Upaj Mandi Samiti Bichhiya",
+        "Mandla APMC",
+        "Nainpur APMC"
+      ],
+      "Mandsaur": [
+        "Bhanpura APMC",
+        "Daloda APMC",
+        "Garoth APMC",
+        "Garoth(F&V) APMC",
+        "Mandsaur APMC",
+        "Piplya APMC",
+        "Shamgarh APMC",
+        "Sitamau APMC",
+        "Suvasra APMC"
+      ],
+      "Morena": [
+        "Ambaha APMC",
+        "Banmorkalan APMC",
+        "Kailaras APMC",
+        "Morena APMC",
+        "Sabalgarh APMC"
+      ],
+      "Narmadapuram": [
+        "Babai (Makhan Nagar) APMC",
+        "Banapura APMC",
+        "Bankhedi APMC",
+        "Itarsi APMC",
+        "Narmadapuram APMC",
+        "Pipariya APMC"
+      ],
+      "Narsinghpur": [
+        "Gadarwada APMC",
+        "Gotegaon APMC",
+        "Gotegaon(F&V) APMC",
+        "Kareli APMC",
+        "Narsinghpur APMC",
+        "Tendukheda APMC"
+      ],
+      "Neemuch": [
+        "Javad APMC",
+        "Manasa APMC",
+        "Neemuch APMC"
+      ],
+      "Niwadi": [
+        "Niwadi APMC"
+      ],
+      "Pandhurna": [
+        "Pandhurna APMC",
+        "Saunsar APMC"
+      ],
+      "Panna": [
+        "Panna APMC"
+      ],
+      "Raisen": [
+        "Bareli APMC",
+        "Begamganj APMC",
+        "Gairatganj APMC",
+        "Obedullaganj APMC",
+        "Raisen APMC"
+      ],
+      "Rajgarh": [
+        "Biaora APMC",
+        "Chhapiheda APMC",
+        "Jeerapur (F&V) APMC",
+        "Jeerapur APMC",
+        "Khilchipur APMC",
+        "Khujner APMC",
+        "Kurawar APMC",
+        "Narsinghgarh APMC",
+        "Pachaur APMC",
+        "Sarangpur APMC"
+      ],
+      "Ratlam": [
+        "A lot APMC",
+        "Jaora APMC",
+        "Ratlam APMC",
+        "Sailana APMC",
+        "Taal APMC"
+      ],
+      "Rewa": [
+        "Baikunthpur APMC",
+        "Chaakghat APMC"
+      ],
+      "Sagar": [
+        "Banda APMC",
+        "Deori (F&V) APMC",
+        "Deori APMC",
+        "Jaisinagar APMC",
+        "Kesli APMC",
+        "Khurai APMC",
+        "Malthone(F&V) APMC",
+        "Rahatgarh APMC",
+        "Sagar APMC",
+        "Shahagarh APMC"
+      ],
+      "Satna": [
+        "Nagod APMC",
+        "Satna APMC"
+      ],
+      "Sehore": [
+        "Ashta APMC",
+        "Bherunda (Nasrullaganj) APMC",
+        "Ichhawar APMC",
+        "Jawar APMC",
+        "Rehati APMC",
+        "Sehore APMC",
+        "Sehore(F&V) APMC",
+        "Shyampur APMC"
+      ],
+      "Seoni": [
+        "Chhpara APMC",
+        "Ghansour APMC",
+        "Keolari APMC",
+        "Lakhnadon APMC",
+        "Palari APMC",
+        "Seoni APMC"
+      ],
+      "Shajapur": [
+        "Agar APMC",
+        "Akodiya APMC",
+        "Akodiya(F&V) APMC",
+        "Badod APMC",
+        "Berachha APMC",
+        "Kalapipal APMC",
+        "Maksi APMC",
+        "Momanbadodiya APMC",
+        "Shajapur APMC",
+        "Shajapur(F&V) APMC",
+        "Shujalpur APMC"
+      ],
+      "Shehdol": [
+        "Budhar APMC",
+        "Shahdol APMC"
+      ],
+      "Sheopur": [
+        "Sheopurkalan (F&V) APMC",
+        "Sheopurkalan APMC",
+        "Vijaypur APMC"
+      ],
+      "Shivpuri": [
+        "Badarwas APMC",
+        "Barad APMC",
+        "Karera APMC",
+        "Khaniadhana APMC",
+        "Kolaras APMC",
+        "Magroni APMC",
+        "Pichhour APMC",
+        "Pohari APMC",
+        "Rannod APMC",
+        "Shivpuri APMC",
+        "Shivpuri(F&V) APMC"
+      ],
+      "Sidhi": [
+        "Sidhi APMC"
+      ],
+      "Singroli": [
+        "Singroli APMC"
+      ],
+      "Tikamgarh": [
+        "Palera APMC",
+        "Tikamgarh APMC"
+      ],
+      "Ujjain": [
+        "Badnagar APMC",
+        "Khachrod APMC",
+        "Mahidpur APMC",
+        "Nagda APMC",
+        "Tarana APMC",
+        "Ujjain APMC",
+        "Unhel APMC"
+      ],
+      "Umariya": [
+        "Umariya APMC"
+      ],
+      "Vidisha": [
+        "Ganjbasoda APMC",
+        "Kurwai APMC",
+        "Lateri APMC",
+        "Shamshabad APMC",
+        "Sironj APMC",
+        "Vidisha APMC"
+      ]
+    },
+    "commodities": [
+      "Absinthe",
+      "Akarkara",
+      "Apple",
+      "Asalia",
+      "Asgand",
+      "Ashwagandha",
+      "Bajra(Pearl Millet/Cumbu)",
+      "Banana",
+      "Barley(Jau)",
+      "Bengal Gram(Gram)(Whole)",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Black Gram(Urd Beans)(Whole)",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chena",
+      "Chiaseeds",
+      "Chikoos(Sapota)",
+      "Chili Red",
+      "Colacasia",
+      "Coriander(Leaves)",
+      "Cotton",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Drumstick",
+      "Garlic",
+      "Ginger(Dry)",
+      "Ginger(Green)",
+      "Green Chilli",
+      "Green Gram(Moong)(Whole)",
+      "Green Peas",
+      "Groundnut",
+      "Guava",
+      "Gur(Jaggery)",
+      "Harrah",
+      "Isabgul(Psyllium)",
+      "Jowar(Sorghum)",
+      "Kabuli Chana(Chickpeas-White)",
+      "Karbuja(Musk Melon)",
+      "Kodo Millet(Varagu)",
+      "Kutki",
+      "Ladies Finger",
+      "Lak(Teora)",
+      "Lemon",
+      "Lentil(Masur)(Whole)",
+      "Linseed",
+      "Maize",
+      "Methi Seeds",
+      "Methi(Leaves)",
+      "Mousambi(Sweet Lime)",
+      "Mustard",
+      "Onion",
+      "Orange",
+      "Other green and fresh vegetables",
+      "Paddy(Common)",
+      "Papaya",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
+      "Pineapple",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Red gram/Arhar/Tur(whole)",
+      "Ridgeguard(Tori)",
+      "Round gourd",
+      "Same/Savi",
+      "Sesamum(Sesame,Gingelly,Til)",
+      "Soyabean",
+      "Spinach",
+      "Sponge gourd",
+      "Sweet Potato",
+      "Taramira",
+      "Taro (Arvi) Leaves",
+      "Tomato",
+      "Water Melon",
+      "Water chestnut",
+      "Wheat",
+      "White Muesli",
+      "basil",
+      "buttery",
+      "nigella",
+      "nigella seeds",
+      "poppy seeds"
+    ]
+  },
+  "Maharashtra": {
+    "districts": {
+      "Ahilyanagar": [
+        "APMC Ahilyanagar",
+        "APMC Jamkhed",
+        "APMC Karjat",
+        "APMC Kopargaon",
+        "APMC Pathardi",
+        "APMC Rahata",
+        "APMC Rahuri",
+        "APMC Shevgaon",
+        "APMC Shrirampur",
+        "Karjat(Rashin)",
+        "Newasa(Ghodegaon)",
+        "Prasanna Krushi Market, Tal Parnet, Dist Ahilyanagar",
+        "Rahuri(Vambori)",
+        "Shevgaon(Bodhegaon)"
+      ],
+      "Akola": [
+        "APMC Akola",
+        "APMC Murtizapur",
+        "APMC Telhara",
+        "Akola(Borgaon Manju)"
+      ],
+      "Amarawati": [
+        "APMC Achalpur",
+        "APMC Amarawati",
+        "APMC Morshi",
+        "APMC Nandgaon Khandeshwar",
+        "Amrawati(Frui & Veg. Market)",
+        "Varud(Rajura Bazar)"
+      ],
+      "Beed": [
+        "APMC Gevrai",
+        "APMC Kille Dharur",
+        "APMC Majalgaon"
+      ],
+      "Buldhana": [
+        "APMC Chikali",
+        "APMC Deoulgaon Raja",
+        "APMC Malkapur",
+        "APMC Mehekar",
+        "APMC Shegaon"
+      ],
+      "Chandrapur": [
+        "APMC  Chimur",
+        "APMC Chandrapur",
+        "APMC Gondpimpri",
+        "APMC Mul",
+        "APMC Nagbhid",
+        "APMC Pombhurna",
+        "APMC Sindevahi",
+        "Chandrapur(Ganjwad)"
+      ],
+      "Chattrapati Sambhajinagar": [
+        "APMC Chattrapati Sambhajinagar",
+        "APMC Gangapur",
+        "APMC Lasur Station",
+        "APMC Paithan",
+        "APMC Vaijpur"
+      ],
+      "Dharashiv": [
+        "APMC Kalamb (Dharashiv)",
+        "APMC Murum",
+        "APMC Tuljapur"
+      ],
+      "Dhule": [
+        "APMC Dhule"
+      ],
+      "Gadchiroli": [
+        "APMC Armori",
+        "APMC Chamorshi",
+        "APMC Gadchiroli",
+        "Armori(Desaiganj)"
+      ],
+      "Gondiya": [
+        "APMC Amgaon",
+        "APMC Gondiya",
+        "APMC Goregaon",
+        "APMC Tiroda"
+      ],
+      "Hingoli": [
+        "APMC Hingoli",
+        "APMC Sengoan",
+        "Hingoli(Kanegoan Naka)"
+      ],
+      "Jalgaon": [
+        "APMC Bhusaval",
+        "APMC Jalgaon",
+        "APMC Pachora"
+      ],
+      "Jalna": [
+        "APMC Ambad (Vadigodri)",
+        "APMC BHOKARDAN",
+        "APMC Jalana",
+        "APMC Partur"
+      ],
+      "Kolhapur": [
+        "APMC Kolhapur",
+        "Kolhapur(Laxmipuri)"
+      ],
+      "Latur": [
+        "APMC  Latur",
+        "APMC Ahmedpur",
+        "APMC Aurad Shahajani",
+        "APMC Jalkot",
+        "Latur(Murud)"
+      ],
+      "Mumbai": [
+        "APMC Mumbai",
+        "Mumbai- Fruit Market",
+        "Mumbai-Onion & Potato Market"
+      ],
+      "Nagpur": [
+        "APMC Hingna",
+        "APMC Kalmeshwar",
+        "APMC Kamthi",
+        "APMC Nagpur",
+        "APMC Parshiwani",
+        "APMC Umared"
+      ],
+      "Nanded": [
+        "APMC Bhokar",
+        "APMC Kinwat",
+        "APMC Mudkhed",
+        "Hadgaon(Tamsa)"
+      ],
+      "Nashik": [
+        "APMC Chandwad",
+        "APMC Ghoti",
+        "APMC Kalvan",
+        "APMC Lasalgaon",
+        "APMC Malegaon",
+        "APMC Manmad",
+        "APMC Nasik",
+        "APMC Pimpalgaon Baswant",
+        "APMC Yeola",
+        "Perfect Krishi Market Yard Pvt Ltd, Dist Nashik",
+        "Pimpalgaon Baswant(Saykheda)"
+      ],
+      "Palghar": [
+        "APMC  VASAI",
+        "APMC Palghar"
+      ],
+      "Parbhani": [
+        "APMC Jintur",
+        "APMC Manwat",
+        "APMC Pathari",
+        "Shree Salasar Krushi Bazar, Dist Parbhani"
+      ],
+      "Pune": [
+        "APMC Baramati",
+        "APMC Pune",
+        "Khed(Chakan)",
+        "Pune(Moshi)",
+        "Pune(Pimpri)"
+      ],
+      "Raigad": [
+        "APMC Alibagh",
+        "APMC Karjat(Raigad)",
+        "APMC Murud",
+        "APMC Panvel"
+      ],
+      "Sangli": [
+        "APMC Vita",
+        "Sangli(Miraj)",
+        "Sangli(Phale, Bhajipala Market)"
+      ],
+      "Satara": [
+        "APMC Karad",
+        "APMC Patan",
+        "APMC Vaduj"
+      ],
+      "Solapur": [
+        "APMC Akluj",
+        "APMC Barshi",
+        "APMC Dudhani",
+        "APMC Mangal Wedha",
+        "APMC Pandharpur",
+        "APMC Sangola",
+        "APMC Solapur",
+        "Barshi(Vairag)",
+        "Perfect Krushi Market Yard, Tal Madha, Dist Solapur"
+      ],
+      "Wardha": [
+        "APMC Pulgaon",
+        "Sindi (Selu)"
+      ],
+      "Washim": [
+        "Agriculture Produce Market Committee Washim"
+      ],
+      "Yavatmal": [
+        "APMC Babhulgaon",
+        "APMC Mahagaon",
+        "APMC Pusad",
+        "APMC Ralegaon",
+        "APMC Umarkhed",
+        "KISAN MARKET YARD",
+        "Shekari Krushi Khajgi Bazar, Arni, Dist Yavatmal",
+        "Umarked(Danki)"
+      ]
+    },
+    "commodities": [
+      "Almond(Badam)",
+      "Amla(Nelli Kai)",
+      "Apple",
+      "Arecanut(Betelnut/Supari)",
+      "Bajra(Pearl Millet/Cumbu)",
+      "Banana",
+      "Banana - Green",
+      "Beans",
+      "Beetroot",
+      "Bengal Gram Dal(Chana Dal)",
+      "Bengal Gram(Gram)(Whole)",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Black Gram Dal(Urd Dal)",
+      "Black Gram(Urd Beans)(Whole)",
+      "Black pepper",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Cardamom",
+      "Carrot",
+      "Cashewnuts",
+      "Castor Seed",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Chili Red",
+      "Chilly Capsicum",
+      "Cinamon(Dalchini)",
+      "Coconut",
+      "Coriander(Leaves)",
+      "Corriander seed",
+      "Cotton",
+      "Cowpea(Lobia/Karamani)",
+      "Cucumbar(Kheera)",
+      "Cummin Seed(Jeera)",
+      "Drumstick",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Grapes",
+      "Green Chilli",
+      "Green Gram Dal(Moong Dal)",
+      "Green Gram(Moong)(Whole)",
+      "Green Peas",
+      "Ground Nut Seed",
+      "Groundnut",
+      "Guar",
+      "Guava",
+      "Gur(Jaggery)",
+      "Jack Fruit(Ripe)",
+      "Jowar(Sorghum)",
+      "Karbuja(Musk Melon)",
+      "Lentil(Masur)(Whole)",
+      "Lime",
+      "Little gourd(Kundru)",
+      "Maize",
+      "Mango(Raw-Ripe)",
+      "Masur Dal",
+      "Methi Seeds",
+      "Methi(Leaves)",
+      "Mint(Pudina)",
+      "Mousambi(Sweet Lime)",
+      "Mustard",
+      "Onion",
+      "Onion Green",
+      "Orange",
+      "Paddy(Common)",
+      "Papaya",
+      "Peas Wet",
+      "Pineapple",
+      "Pointed gourd(Parval)",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Ragi(Finger Millet)",
+      "Red gram split/Arhar dal/Tur dal",
+      "Red gram/Arhar/Tur(whole)",
+      "Rice",
+      "Ridgeguard(Tori)",
+      "Sabu Dan",
+      "Safflower",
+      "Seetapal",
+      "Sesamum(Sesame,Gingelly,Til)",
+      "Snakeguard",
+      "Soanf",
+      "Soyabean",
+      "Spinach",
+      "Sugar",
+      "Sugarcane",
+      "Sunflower/Sunflower Seed",
+      "Sweet Potato",
+      "Sweet Pumpkin",
+      "Tamarind Fruit",
+      "Tender Coconut",
+      "Tomato",
+      "Turmeric",
+      "Water Melon",
+      "Wheat"
+    ]
+  },
+  "NCT of Delhi": {
+    "districts": {
+      "Delhi": [
+        "APMC Azadpur",
+        "APMC Keshopur",
+        "Flower Market,Gazipur APMC"
+      ]
+    },
+    "commodities": [
+      "Amla(Nelli Kai)",
+      "Anthorium",
+      "Apple",
+      "BOP",
+      "Banana",
+      "Banana - Green",
+      "Beetroot",
+      "Ber(Zizyphus/Borehannu)",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carnation",
+      "Carrot",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Chrysanthemum(Loose)",
+      "Coriander(Leaves)",
+      "Cucumbar(Kheera)",
+      "Custard Apple(Sharifa)",
+      "Delha",
+      "Garlic",
+      "Ginger(Green)",
+      "Grapes",
+      "Guar",
+      "Guava",
+      "Jack Fruit(Ripe)",
+      "Jaffri",
+      "Kinnow",
+      "Lemon",
+      "Lilly",
+      "Lotus",
+      "Lotus Sticks",
+      "Mango",
+      "Marigold(Calcutta)",
+      "Marigold(loose)",
+      "Methi(Leaves)",
+      "Mint(Pudina)",
+      "Mousambi(Sweet Lime)",
+      "Mushroom",
+      "Onion",
+      "Onion Green",
+      "Orange",
+      "Orchid",
+      "Papaya",
+      "Patti Calcutta",
+      "Peas Wet",
+      "Persimon(Japani Fal)",
+      "Pineapple",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Raibel",
+      "Rose(Local)",
+      "Rose(Loose))",
+      "Spinach",
+      "Sweet Potato",
+      "Sweet Pumpkin",
+      "Tender Coconut",
+      "Tinda",
+      "Tomato",
+      "Tube Rose(Double)",
+      "Tube Rose(Single)",
+      "Tulip",
+      "Turnip",
+      "Water Melon",
+      "Yam(Ratalu)"
+    ]
+  },
+  "Nagaland": {
+    "districts": {
+      "Dimapur": [
+        "Dimapur APMC"
+      ],
+      "Phek": [
+        "Phek APMC"
+      ]
+    },
+    "commodities": [
+      "Beans",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Brinjal",
+      "Cabbage",
+      "Green Chilli",
+      "Leafy Vegetable",
+      "Pumpkin",
+      "Tomato"
+    ]
+  },
+  "Odisha": {
+    "districts": {
+      "Angul": [
+        "Angaura APMC",
+        "Pallahara APMC"
+      ],
+      "Balasore": [
+        "Balasore APMC",
+        "Barikpur APMC",
+        "Nilagiri APMC"
+      ],
+      "Bargarh": [
+        "Attabira APMC",
+        "Bargarh APMC",
+        "Bargarh(Barapalli) APMC",
+        "Godbhaga APMC",
+        "Padampur APMC",
+        "Sohela APMC"
+      ],
+      "Bhadrak": [
+        "Chandabali APMC"
+      ],
+      "Bolangir": [
+        "Bolangir APMC",
+        "Bolangir(Patnagarh) APMC",
+        "Kantabaji APMC",
+        "Tusura APMC"
+      ],
+      "Boudh": [
+        "Boudh APMC"
+      ],
+      "Cuttack": [
+        "Banki APMC",
+        "Kendupatna APMC",
+        "Kendupatna(Niali) APMC",
+        "Rairangpur APMC"
+      ],
+      "Dhenkanal": [
+        "Dhenkanal APMC",
+        "Hindol APMC",
+        "Kamakhyanagar APMC"
+      ],
+      "Gajapati": [
+        "Kasinagar APMC",
+        "Parlakhemundi APMC"
+      ],
+      "Ganjam": [
+        "Bhanjanagar APMC",
+        "Digapahandi APMC",
+        "Hinjilicut APMC"
+      ],
+      "Jagatsinghpur": [
+        "Rahama APMC"
+      ],
+      "Jajpur": [
+        "Jajpur APMC"
+      ],
+      "Jharsuguda": [
+        "Jharsuguda APMC"
+      ],
+      "Kalahandi": [
+        "Bhawanipatna APMC",
+        "Junagarh APMC",
+        "Kalahandi(Dharamagarh) APMC",
+        "Kesinga APMC",
+        "Mukhiguda APMC"
+      ],
+      "Kandhamal": [
+        "Kandhamal APMC"
+      ],
+      "Kendrapara": [
+        "Chatta Krushak Bazar APMC",
+        "Gopa APMC",
+        "Kendrapara APMC",
+        "Kendrapara(Marshaghai) APMC",
+        "Pattamundai APMC"
+      ],
+      "Keonjhar": [
+        "Anandapur APMC",
+        "Keonjhar APMC",
+        "Keonjhar(Dhekikote) APMC"
+      ],
+      "Khurda": [
+        "Balugaon APMC",
+        "Damana Hat APMC",
+        "Jatni APMC"
+      ],
+      "Koraput": [
+        "Koraput APMC",
+        "Koraput(Semilguda) APMC"
+      ],
+      "Malkangiri": [
+        "Malkanagiri APMC",
+        "Malkangiri(Korakunda) APMC"
+      ],
+      "Mayurbhanja": [
+        "Betnoti APMC",
+        "Karanjia APMC",
+        "Narasinghpur APMC",
+        "Udala APMC"
+      ],
+      "Nayagarh": [
+        "Bahadajholla APMC",
+        "Sarankul APMC"
+      ],
+      "Nuapada": [
+        "Khariar Road APMC"
+      ],
+      "Puri": [
+        "Dumal APMC",
+        "Nimapara APMC",
+        "Sakhigopal APMC"
+      ],
+      "Rayagada": [
+        "Gunpur APMC",
+        "Rayagada APMC",
+        "Rayagada(Muniguda) APMC"
+      ],
+      "Sambalpur": [
+        "Gosala APMC",
+        "Rairakhol APMC",
+        "Sambalpur APMC"
+      ],
+      "Sonepur": [
+        "Birmaharajpur APMC",
+        "Dungurapalli APMC",
+        "Pandkital APMC"
+      ],
+      "Sundergarh": [
+        "Bonai APMC",
+        "Sargipali APMC"
+      ]
+    },
+    "commodities": [
+      "Banana - Green",
+      "Beetroot",
+      "Betal Leaves",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Carrot",
+      "Cauliflower",
+      "Cluster beans",
+      "Coconut",
+      "Cotton",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Drumstick",
+      "Garlic",
+      "Ginger(Green)",
+      "Goat",
+      "Green Chilli",
+      "Leafy Vegetable",
+      "Little gourd(Kundru)",
+      "Onion",
+      "Papaya(Raw)",
+      "Pointed gourd(Parval)",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Rice",
+      "Ridgeguard(Tori)",
+      "Seetapal",
+      "Sponge gourd",
+      "Tomato",
+      "Water Melon",
+      "Yam(Ratalu)"
+    ]
+  },
+  "Punjab": {
+    "districts": {
+      "Fatehgarh": [
+        "Khamano APMC"
+      ],
+      "Fazilka": [
+        "Jalalabad APMC"
+      ],
+      "Ferozpur": [
+        "Zira APMC"
+      ],
+      "Gurdaspur": [
+        "Dhariwal APMC",
+        "Dinanagar APMC"
+      ],
+      "Hoshiarpur": [
+        "Mukerian(Talwara) APMC",
+        "Tanda Urmur APMC"
+      ],
+      "Jalandhar": [
+        "Adampur APMC",
+        "Bhogpur APMC",
+        "Lohian Khas APMC",
+        "Mehatpur APMC"
+      ],
+      "Ludhiana": [
+        "Doraha APMC",
+        "Sahnewal APMC"
+      ],
+      "Mansa": [
+        "Bareta APMC"
+      ],
+      "Nawanshahr": [
+        "Nawan Shahar(Subzi Mandi) APMC",
+        "Nawanshahar APMC"
+      ],
+      "Patiala": [
+        "Rajpura APMC"
+      ],
+      "Ropar (Rupnagar)": [
+        "Chamkaur Sahib APMC",
+        "Morinda APMC"
+      ],
+      "Sangrur": [
+        "Lehra Gaga APMC"
+      ],
+      "Tarntaran": [
+        "Naushera Pannuan APMC",
+        "Patti APMC",
+        "Tarantaran APMC"
+      ]
+    },
+    "commodities": [
+      "Amla(Nelli Kai)",
+      "Apple",
+      "Banana",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Coconut Coir",
+      "Coriander(Leaves)",
+      "Cucumbar(Kheera)",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "Field Pea",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Green Chilli",
+      "Guava",
+      "Kinnow",
+      "Leafy Vegetable",
+      "Lemon",
+      "Methi(Leaves)",
+      "Mousambi(Sweet Lime)",
+      "Onion",
+      "Orange",
+      "Paddy(Basmati)",
+      "Paddy(Common)",
+      "Papaya",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
+      "Pineapple",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Round gourd",
+      "Season Leaves",
+      "Spinach",
+      "Squash(Chappal Kadoo)",
+      "Sweet Potato",
+      "Sweet Pumpkin",
+      "Tomato",
+      "Turnip",
+      "Water Melon",
+      "Yam(Ratalu)"
+    ]
+  },
+  "Rajasthan": {
+    "districts": {
+      "Ajmer": [
+        "Madanganj Kishangarh APMC"
+      ],
+      "Alwar": [
+        "Kherli APMC"
+      ],
+      "Baran": [
+        "Anta APMC",
+        "Baran APMC",
+        "Nahargarh APMC",
+        "Samraniyan APMC"
+      ],
+      "Barmer": [
+        "Dhorimanna APMC"
+      ],
+      "Beawar": [
+        "Bijaynagar APMC"
+      ],
+      "Bharatpur": [
+        "Bharatpur APMC",
+        "Bhusawar Bair APMC"
+      ],
+      "Bikaner": [
+        "Pugal Road Grain APMC"
+      ],
+      "Bundi": [
+        "Bundi APMC"
+      ],
+      "Chittorgarh": [
+        "Begu APMC"
+      ],
+      "Churu": [
+        "Sadulpur APMC"
+      ],
+      "Deeg": [
+        "Deeg APMC",
+        "Kama APMC",
+        "Sikri APMC"
+      ],
+      "Ganganagar": [
+        "Gajsinghpur APMC",
+        "Kesarisinghpur APMC",
+        "Padampur APMC",
+        "Rawla APMC",
+        "Sadulshahar APMC",
+        "Sriganganagar (F&V) APMC",
+        "Suratgarh APMC"
+      ],
+      "Hanumangarh": [
+        "Bhadara APMC",
+        "Dablirathan APMC",
+        "Sangriya APMC"
+      ],
+      "Jalore": [
+        "Bhinmal APMC",
+        "Jalore APMC",
+        "Raniwara APMC"
+      ],
+      "Jhalawar": [
+        "Bhawani Mandi APMC",
+        "Choumahla APMC",
+        "Dag APMC",
+        "Iklera APMC"
+      ],
+      "Jhunjhunu": [
+        "Surajgarh APMC"
+      ],
+      "Kota": [
+        "Ramganjmandi APMC"
+      ],
+      "Nagaur": [
+        "Jayal APMC"
+      ],
+      "Pali": [
+        "Rani APMC"
+      ],
+      "Pratapgarh": [
+        "Chhotisadri APMC",
+        "Pratapgarh APMC"
+      ],
+      "Swai Madhopur": [
+        "Sawai Madhopur APMC"
+      ],
+      "Tonk": [
+        "Deoli APMC",
+        "Dooni APMC",
+        "Malpura APMC"
+      ],
+      "Udaipur": [
+        "Fatehnagar APMC",
+        "Udaipur (F&V) APMC"
+      ]
+    },
+    "commodities": [
+      "Amla(Nelli Kai)",
+      "Apple",
+      "Bajra(Pearl Millet/Cumbu)",
+      "Banana",
+      "Barley(Jau)",
+      "Beetroot",
+      "Bengal Gram(Gram)(Whole)",
+      "Ber(Zizyphus/Borehannu)",
+      "Bhindi(Ladies Finger)",
+      "Big Gram",
+      "Bitter gourd",
+      "Black Gram Dal(Urd Dal)",
+      "Black Gram(Urd Beans)(Whole)",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Cluster beans",
+      "Colacasia",
+      "Coriander(Leaves)",
+      "Corriander seed",
+      "Cotton",
+      "Cowpea(Lobia/Karamani)",
+      "Cucumbar(Kheera)",
+      "Cummin Seed(Jeera)",
+      "Dhaincha",
+      "Garlic",
+      "Ginger(Green)",
+      "Grapes",
+      "Green Chilli",
+      "Green Gram Dal(Moong Dal)",
+      "Green Gram(Moong)(Whole)",
+      "Ground Nut Seed",
+      "Groundnut",
+      "Guar",
+      "Guar Seed(Cluster Beans Seed)",
+      "Guava",
+      "Jowar(Sorghum)",
+      "Karbuja(Musk Melon)",
+      "Kinnow",
+      "Lemon",
+      "Linseed",
+      "Mahedi",
+      "Maize",
+      "Mataki",
+      "Mint(Pudina)",
+      "Moath Dal",
+      "Mousambi(Sweet Lime)",
+      "Mustard",
+      "Onion",
+      "Onion Green",
+      "Orange",
+      "Paddy(Basmati)",
+      "Paddy(Common)",
+      "Papaya",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
+      "Pineapple",
+      "Pointed gourd(Parval)",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Red gram/Arhar/Tur(whole)",
+      "Sesamum(Sesame,Gingelly,Til)",
+      "Soyabean",
+      "Spinach",
+      "Sweet Potato",
+      "Taramira",
+      "Tender Coconut",
+      "Tinda",
+      "Tomato",
+      "Water Melon",
+      "Wheat"
+    ]
+  },
+  "Tamil Nadu": {
+    "districts": {
+      "Ariyalur": [
+        "Ariyalur(Uzhavar Sandhai)",
+        "Jeyankondam (Uzhavar Sandhai )"
+      ],
+      "Chengalpet": [
+        "Guduvancheri(Uzhavar Sandhai )",
+        "Jameenrayapettai(Uzhavar Sandhai )",
+        "Medavakkam(Uzhavar Sandhai )",
+        "Nanganallur(Uzhavar Sandhai )",
+        "Pallavaram(Uzhavar Sandhai )"
+      ],
+      "Coimbatore": [
+        "Kurichi(Uzhavar Sandhai )",
+        "Mettupalayam(Uzhavar Sandhai )",
+        "Pollachi(Uzhavar Sandhai )",
+        "RSPuram(Uzhavar Sandhai )",
+        "Singanallur(Uzhavar Sandhai )",
+        "Sulur(Uzhavar Sandhai )",
+        "Sundarapuram(Uzhavar Sandhai )",
+        "Vadavalli(Uzhavar Sandhai )"
+      ],
+      "Cuddalore": [
+        "Chidambaram(Uzhavar Sandhai )",
+        "Cuddalore(Uzhavar Sandhai )",
+        "Panruti(Uzhavar Sandhai )",
+        "Vadalur(Uzhavar Sandhai )",
+        "Viruthachalam(Uzhavar Sandhai )"
+      ],
+      "Dharmapuri": [
+        "A.Jattihalli(Uzhavar Sandhai )",
+        "Dharmapuri(Uzhavar Sandhai )",
+        "Harur(Uzhavar Sandhai )",
+        "Karimangalam(Uzhavar Sandhai)",
+        "Palacode(Uzhavar Sandhai )",
+        "Pennagaram(Uzhavar Sandhai )"
+      ],
+      "Dindigul": [
+        "Chinnalapatti(Uzhavar Sandhai )",
+        "Dindigul(Uzhavar Sandhai )",
+        "Kodaikkanal(Uzhavar Sandhai)",
+        "Vedasandur(Uzhavar Sandhai )"
+      ],
+      "Erode": [
+        "Gobichettipalayam(Uzhavar Sandhai )",
+        "Periyar Nagar(Uzhavar Sandhai )",
+        "Perundurai(Uzhavar Sandhai )",
+        "Sampath Nagar(Uzhavar Sandhai )",
+        "Sathiyamagalam(Uzhavar Sandhai )",
+        "Thalavadi(Uzhavar Sandhai )"
+      ],
+      "Kallakurichi": [
+        "Kallakurichi(Uzhavar Sandhai )",
+        "Sankarapuram(Uzhavar Sandhai )",
+        "Ulundurpet RM"
+      ],
+      "Kancheepuram": [
+        "Kancheepuram(Uzhavar Sandhai )",
+        "Kundrathur(Uzhavar Sandhai )",
+        "Padappai(Uzhavar Sandhai )",
+        "Sunguvarchatram(Uzhavar Sandhai )"
+      ],
+      "Kannyiakumari": [
+        "Myladi(Uzhavar Sandhai )",
+        "Vadaseri RM"
+      ],
+      "Karur": [
+        "Gandhigramam(Uzhavar Sandhai)",
+        "Karur(Uzhavar Sandhai )",
+        "Kulithalai(Uzhavar Sandhai )",
+        "Pallapatti (Uzhavar Sandhai )",
+        "Velayuthampalayam(Uzhavar Sandhai )",
+        "Vengamedu(Uzhavar Sandhai )"
+      ],
+      "Krishnagiri": [
+        "Avallapalli(Uzhavar Sandhai )",
+        "Denkanikottai(Uzhavar Sandhai )",
+        "Hosur(Uzhavar Sandhai )",
+        "Kaveripattinam(Uzhavar Sandhai )",
+        "Krishnagiri(Uzhavar Sandhai )"
+      ],
+      "Madurai": [
+        "Anaiyur(Uzhavar Sandhai )",
+        "Anna nagar(Uzhavar Sandhai )",
+        "Chokkikulam(Uzhavar Sandhai )",
+        "Melur(Uzhavar Sandhai )",
+        "Palanganatham(Uzhavar Sandhai )",
+        "Thirumangalam(Uzhavar Sandhai )",
+        "Usilampatti(Uzhavar Sandhai )"
+      ],
+      "Mayiladuthurai": [
+        "Mayiladuthurai(Uzhavar Sandhai )",
+        "Sirkali(Uzhavar Sandhai )"
+      ],
+      "Nagapattinam": [
+        "Nagapattinam(Uzhavar Sandhai )",
+        "Vedaranyam(Uzhavar Sandhai)"
+      ],
+      "Namakkal": [
+        "Kumarapalayam(Uzhavar Sandhai )",
+        "Mohanur(Uzhavar Sandhai )",
+        "Namakkal(Uzhavar Sandhai )",
+        "Paramathivelur(Uzhavar Sandhai )",
+        "Rasipuram(Uzhavar Sandhai )",
+        "Tiruchengode RM"
+      ],
+      "Perambalur": [
+        "Perambalur(Uzhavar Sandhai )"
+      ],
+      "Pudukkottai": [
+        "Alangudi(Uzhavar Sandhai )",
+        "Aranthangi(Uzhavar Sandhai )",
+        "Gandarvakottai(Uzhavar Sandhai )",
+        "Karambakkudi(Uzhavar Sandhai )",
+        "Ponnamaravathi(Uzhavar Sandhai)",
+        "Pudukottai(Uzhavar Sandhai )",
+        "Viralimalai(Uzhavar Sandhai )"
+      ],
+      "Ramanathapuram": [
+        "Kamuthi(Uzhavar Sandhai )",
+        "Paramakudi(Uzhavar Sandhai )",
+        "Ramanathapuram(Uzhavar Sandhai )"
+      ],
+      "Ranipet": [
+        "Arcot(Uzhavar Sandhai )",
+        "Ranipettai(Uzhavar Sandhai )"
+      ],
+      "Salem": [
+        "Ammapet(Uzhavar Sandhai )",
+        "Athur(Uzhavar Sandhai )",
+        "Attayampatti(Uzhavar Sandhai )",
+        "Edapadi (Uzhavar Sandhai )",
+        "Elampillai(Uzhavar Sandhai )",
+        "Hasthampatti(Uzhavar Sandhai )",
+        "Jalagandapuram(Uzhavar Sandhai )",
+        "Mecheri(Uzhavar Sandhai)",
+        "Mettur(Uzhavar Sandhai )",
+        "Sooramangalam(Uzhavar Sandhai )",
+        "Thammampatti (Uzhavar Sandhai )",
+        "Thathakapatti(Uzhavar Sandhai )",
+        "Vazhapadi(Uzhavar Sandhai)"
+      ],
+      "Sivagangai": [
+        "Devakottai (Uzhavar Sandhai )",
+        "Karaikudi(Uzhavar Sandhai )",
+        "Singampunari(Uzhavar Sandhai )",
+        "Sivagangai (Uzhavar Sandhai )",
+        "Tirupatthur(Uzhavar Sandhai )"
+      ],
+      "Thanjavur": [
+        "Kumbakonam (Uzhavar Sandhai )",
+        "Papanasam(Uzhavar Sandhai )",
+        "Pattukottai(Uzhavar Sandhai )",
+        "Peravurani(Uzhavar Sandhai)",
+        "Thanjavur(Uzhavar Sandhai )",
+        "Tirukattupalli(Uzhavar Sandhai )"
+      ],
+      "The Nilgiris": [
+        "Coonoor(Uzhavar Sandhai )",
+        "Gudalur(Uzhavar Sandhai )",
+        "Udhagamandalam(Uzhavar Sandhai )"
+      ],
+      "Theni": [
+        "Andipatti(Uzhavar Sandhai )",
+        "Bodinayakanur(Uzhavar Sandhai )",
+        "Chinnamanur(Uzhavar Sandhai )",
+        "Devaram(Uzhavar Sandhai )",
+        "Kambam(Uzhavar Sandhai )",
+        "Periyakulam(Uzhavar Sandhai )",
+        "Theni(Uzhavar Sandhai )"
+      ],
+      "Thenkasi": [
+        "Sankarankoil(Uzhavar Sandhai )",
+        "Tenkasi(Uzhavar Sandhai )"
+      ],
+      "Thiruchirappalli": [
+        "KKNagar(Uzhavar Sandhai )",
+        "Lalgudi(Uzhavar Sandhai )",
+        "Manachanallur(Uzhavar Sandhai )",
+        "Manapparai(Uzhavar Sandhai )",
+        "Musiri(Uzhavar Sandhai )",
+        "Thiruverumbur(Uzhavar Sandhai )",
+        "Thuraiyur RM"
+      ],
+      "Thirupathur": [
+        "Natrampalli(Uzhavar Sandhai )",
+        "Thirupathur RM"
+      ],
+      "Thiruppur": [
+        "Dharapuram(Uzhavar Sandhai )",
+        "Kangayam(Uzhavar Sandhai )",
+        "Palladam(Uzhavar Sandhai )",
+        "Tiruppur (North) (Uzhavar Sandhai )",
+        "Tiruppur (South) (Uzhavar Sandhai )",
+        "Udumalpettai RM"
+      ],
+      "Thiruvallur": [
+        "Ambattur(Uzhavar Sandhai )",
+        "Naravarikuppam(Uzhavar Sandhai )",
+        "Paruthipattu(Uzhavar Sandhai )",
+        "Perambakkam(Uzhavar Sandhai )",
+        "Tiruthani(Uzhavar Sandhai )",
+        "Tiruvallur(Uzhavar Sandhai )"
+      ],
+      "Thiruvannamalai": [
+        "Arani(Uzhavar Sandhai )",
+        "Chengam(Uzhavar Sandhai )",
+        "Cheyyar(Uzhavar Sandhai )",
+        "Keelpennathur(Uzhavar Sandhai )",
+        "Polur(Uzhavar Sandhai )",
+        "Tamarainagar(Uzhavar Sandhai )",
+        "Tiruvannamalai(Uzhavar Sandhai )",
+        "Vandavasi(Uzhavar Sandhai )"
+      ],
+      "Thoothukudi": [
+        "Kovilpatti(Uzhavar Sandhai )",
+        "Tuticorin(Uzhavar Sandhai )"
+      ],
+      "Tirunelveli": [
+        "NGO Colony(Uzhavar Sandhai )",
+        "Palayamkottai(Uzhavar Sandhai )"
+      ],
+      "Tiruvarur": [
+        "Mannargudi I(Uzhavar Sandhai )",
+        "Mannargudi II(Uzhavar Sandhai )",
+        "Muthupettai(Uzhavar Sandhai )",
+        "Needamangalam(Uzhavar Sandhai )",
+        "Tiruthuraipoondi(Uzhavar Sandhai )",
+        "Tiruvarur(Uzhavar Sandhai )",
+        "Valangaiman RM"
+      ],
+      "Vellore": [
+        "Gudiyatham(Uzhavar Sandhai )",
+        "Kahithapattarai(Uzhavar Sandhai )",
+        "Katpadi (Uzhavar Sandhai )",
+        "Pallikonda(Uzhavar Sandhai)",
+        "Perampet(Uzhavar Sandhai)",
+        "Vellore RM"
+      ],
+      "Villupuram": [
+        "Gingee(Uzhavar Sandhai )",
+        "Tindivanam RM",
+        "Villupuram(Uzhavar Sandhai )"
+      ],
+      "Virudhunagar": [
+        "Aruppukottai(Uzhavar Sandhai )",
+        "Kariyapatti(Uzhavar Sandhai )",
+        "Rajapalayam(Uzhavar Sandhai )",
+        "Sathur(Uzhavar Sandhai )",
+        "Sivakasi(Uzhavar Sandhai )",
+        "Srivilliputhur(Uzhavar Sandhai )",
+        "Thalavaipuram(Uzhavar Sandhai )",
+        "Virudhunagar(Uzhavar Sandhai )"
+      ]
+    },
+    "commodities": [
+      "Amaranthus",
+      "Amla(Nelli Kai)",
+      "Apple",
+      "Ashgourd",
+      "Baby Corn",
+      "Banana",
+      "Banana - Green",
+      "Beans",
+      "Beetroot",
+      "Betal Leaves",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Chili Red",
+      "Chow Chow",
+      "Cluster beans",
+      "Coconut",
+      "Colacasia",
+      "Coriander(Leaves)",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Custard Apple(Sharifa)",
+      "Drumstick",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "Fig(Anjura/Anjeer)",
+      "Garlic",
+      "Ginger(Green)",
+      "Grapes",
+      "Green Avare(W)",
+      "Green Chilli",
+      "Green Peas",
+      "Groundnut",
+      "Guava",
+      "Indian Beans(Seam)",
+      "Jack Fruit(Ripe)",
+      "Jasmine",
+      "Kakada",
+      "Karbuja(Musk Melon)",
+      "Knool Khol",
+      "Lemon",
+      "Lime",
+      "Mango",
+      "Mango(Raw-Ripe)",
+      "Marigold(Calcutta)",
+      "Mint(Pudina)",
+      "Mousambi(Sweet Lime)",
+      "Mushroom",
+      "Onion",
+      "Onion Green",
+      "Orange",
+      "Papaya",
+      "Pear(Marasebu)",
+      "Pineapple",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Red gram/Arhar/Tur(whole)",
+      "Ridgeguard(Tori)",
+      "Rose(Local)",
+      "Snakeguard",
+      "Soyabean",
+      "Sweet Corn",
+      "Sweet Potato",
+      "Tamarind Fruit",
+      "Tapioca",
+      "Tender Coconut",
+      "Thondekai",
+      "Tomato",
+      "Tube Flower",
+      "Tube Rose(Loose)",
+      "Turnip",
+      "Water Melon",
+      "Yam(Ratalu)"
+    ]
+  },
+  "Telangana": {
+    "districts": {
+      "Adilabad": [
+        "Adilabad (Rythu Bazar)",
+        "Adilabad APMC",
+        "Boath APMC",
+        "Jainath APMC"
+      ],
+      "Bhadradri Kothagudem": [
+        "Bhadrachalam APMC",
+        "Burgampadu APMC",
+        "Dammapet APMC",
+        "Nuguru Charla APMC",
+        "Yellandu APMC"
+      ],
+      "Hyderabad": [
+        "Bowenpally APMC",
+        "Gudimalkapur APMC",
+        "Mahboob Manison APMC",
+        "RYTHU BAZAR ERRAGADDA",
+        "RYTHU BAZAR FALAKNUMA",
+        "RYTHU BAZAR MEHDIPATNAM"
+      ],
+      "Jagtial": [
+        "Medipally AMC"
+      ],
+      "Jogulamba Gadwal": [
+        "Alampur APMC",
+        "Gadwal APMC"
+      ],
+      "Karimnagar": [
+        "Gangadhara APMC",
+        "Husnabad APMC",
+        "Sultanabad APMC"
+      ],
+      "Khammam": [
+        "Enkoor APMC",
+        "Nelakondapally APMC",
+        "Pavilion Ground,Khammam,RBZ",
+        "Sattupalli (Ramalayam),RBZ",
+        "Sattupally APMC"
+      ],
+      "Mahbubnagar": [
+        "Devarakadra APMC",
+        "Mahabubnagar(Rythu Bazar)",
+        "Mahbubnagar APMC"
+      ],
+      "Mancherial": [
+        "Bellampally APMC",
+        "Chennur APMC",
+        "Jannaram APMC",
+        "Luxettipet APMC"
+      ],
+      "Medak": [
+        "Narsapur APMC"
+      ],
+      "Medchal Malkajgiri": [
+        "Kukatpally,RBZ"
+      ],
+      "Nagarkurnool": [
+        "Kalwakurthy APMC",
+        "Kollapur APMC",
+        "Nagarkurnool APMC"
+      ],
+      "Nalgonda": [
+        "Miryalguda(Rythu Bazar)",
+        "Nakrekal APMC",
+        "Venkateswarnagar APMC"
+      ],
+      "Narayanpet": [
+        "Makthal APMC",
+        "Narayanpet APMC"
+      ],
+      "Nirmal": [
+        "Bhainsa APMC",
+        "Khanapur APMC",
+        "Kuber APMC",
+        "Sarangapur APMC161"
+      ],
+      "Nizamabad": [
+        "Nizamabad APMC"
+      ],
+      "Peddapalli": [
+        "Manthani APMC"
+      ],
+      "Rajanna Siricilla": [
+        "Ellanthakunta APMC",
+        "Konaraopet APMC",
+        "Pothgal APMC",
+        "Racharla Boppapur APMC",
+        "Rudrangi APMC",
+        "Sircilla APMC",
+        "Veernapalli APMC",
+        "Vemulawada APMC"
+      ],
+      "Ranga Reddy": [
+        "Babbuguda",
+        "Chevella APMC",
+        "Gaddiannaram APMC",
+        "L B Nagar APMC",
+        "Saroornagar,RBZ",
+        "Shadnagar APMC",
+        "Vanasthalipuram,RBZ"
+      ],
+      "Sangareddy": [
+        "Sadasivpet APMC",
+        "Zaheerabad APMC"
+      ],
+      "Siddipet": [
+        "Bejjenki APMC",
+        "Dubbak APMC",
+        "Gajwel APMC",
+        "Siddipet APMC",
+        "Siddipet(Rythu Bazar)",
+        "Thoguta APMC",
+        "Vantamamidi APMC"
+      ],
+      "Suryapet": [
+        "APMC Tirumalagiri",
+        "Neredcherla APMC",
+        "Suryapeta APMC"
+      ],
+      "Wanaparthy": [
+        "Wanaparthy town APMC"
+      ],
+      "Warangal": [
+        "Cherial APMC",
+        "Narsampet APMC",
+        "Nekkonda APMC",
+        "Warangal APMC"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Avocado",
+      "Banana",
+      "Banana - Green",
+      "Beetroot",
+      "Bengal Gram(Gram)(Whole)",
+      "Ber(Zizyphus/Borehannu)",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Black Gram(Urd Beans)(Whole)",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Calf",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Chow Chow",
+      "Cluster beans",
+      "Colacasia",
+      "Cotton",
+      "Cucumbar(Kheera)",
+      "Custard Apple(Sharifa)",
+      "Drumstick",
+      "Dry Chillies",
+      "Elephant Yam(Suran)/Amorphophallus",
+      "Field Bean(Anumulu)",
+      "Field Pea",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Grapes",
+      "Green Chilli",
+      "Green Gram(Moong)(Whole)",
+      "Groundnut",
+      "Groundnut pods(raw)",
+      "Guava",
+      "Indian Beans(Seam)",
+      "Karbuja(Musk Melon)",
+      "Kinnow",
+      "Kiwi Fruit",
+      "Ladies Finger",
+      "Leafy Vegetable",
+      "Lime",
+      "Little gourd(Kundru)",
+      "Maize",
+      "Mango",
+      "Mango(Raw-Ripe)",
+      "Mousambi(Sweet Lime)",
+      "Onion",
+      "Onion Green",
+      "Orange",
+      "Other green and fresh vegetables",
+      "Ox",
+      "Paddy(Common)",
+      "Paddy(Fine/Superfine/Grade A)",
+      "Papaya",
+      "Pear(Marasebu)",
+      "Pineapple",
+      "Plum",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Red gram/Arhar/Tur(whole)",
+      "Ridgeguard(Tori)",
+      "Safflower",
+      "Sesamum(Sesame,Gingelly,Til)",
+      "Snakeguard",
+      "Soyabean",
+      "Strawberry",
+      "Sweet Potato",
+      "Tamarind Fruit",
+      "Thondekai",
+      "Tinda",
+      "Tomato",
+      "Water Melon",
+      "Wild Cucumber",
+      "Wood",
+      "Yam(Ratalu)"
+    ]
+  },
+  "Tripura": {
+    "districts": {
+      "Dhalai": [
+        "Kulai APMC"
+      ],
+      "Khowai": [
+        "Kalyanpur APMC"
+      ],
+      "North Tripura": [
+        "Dasda APMC"
+      ]
+    },
+    "commodities": [
+      "Ashgourd",
+      "Banana - Green",
+      "Bitter gourd",
+      "Brinjal",
+      "Cabbage",
+      "Cauliflower",
+      "Cowpea(Veg)",
+      "Cucumbar(Kheera)",
+      "Green Chilli",
+      "Onion",
+      "Papaya(Raw)",
+      "Potato",
+      "Raddish",
+      "Rice",
+      "Sweet Pumpkin",
+      "Tomato"
+    ]
+  },
+  "Uttar Pradesh": {
+    "districts": {
+      "Agra": [
+        "Achnera APMC",
+        "Agra APMC",
+        "Khairagarh APMC"
+      ],
+      "Aligarh": [
+        "Khair APMC"
+      ],
+      "Ambedkarnagar": [
+        "Akbarpur APMC"
+      ],
+      "Amethi": [
+        "Jafarganj APMC",
+        "Sultanpur APMC"
+      ],
+      "Amroha": [
+        "Hasanpur APMC"
+      ],
+      "Auraiya": [
+        "Auraiya APMC"
+      ],
+      "Ayodhya": [
+        "Ayodhya APMC",
+        "Rudauli APMC"
+      ],
+      "Azamgarh": [
+        "Azamgarh APMC"
+      ],
+      "Badaun": [
+        "Babrala APMC",
+        "Dataganj APMC",
+        "Ujhani APMC",
+        "Wazirganj APMC"
+      ],
+      "Baghpat": [
+        "Baraut APMC"
+      ],
+      "Bahraich": [
+        "Bahraich APMC",
+        "Mihipurwa APMC",
+        "Naanpara APMC",
+        "Rupaidiha APMC"
+      ],
+      "Balrampur": [
+        "Panchpedwa APMC",
+        "Tulsipur APMC"
+      ],
+      "Banda": [
+        "Atarra APMC",
+        "Baberu APMC",
+        "Banda APMC"
+      ],
+      "Barabanki": [
+        "Barabanki APMC",
+        "Safdarganj APMC"
+      ],
+      "Bareilly": [
+        "Anwala APMC",
+        "Bareilly APMC"
+      ],
+      "Basti": [
+        "Basti APMC"
+      ],
+      "Bijnor": [
+        "Chaandpur APMC",
+        "Kiratpur APMC",
+        "Najibabad APMC"
+      ],
+      "Bulandshahar": [
+        "Buland Shahr APMC",
+        "Gulavati APMC",
+        "Sikarpur APMC",
+        "Siyana APMC"
+      ],
+      "Chandauli": [
+        "Chandoli APMC"
+      ],
+      "Chitrakut": [
+        "Karvi APMC"
+      ],
+      "Etah": [
+        "Awagarh APMC",
+        "Etah APMC"
+      ],
+      "Etawah": [
+        "Bharthna APMC",
+        "Etawah APMC",
+        "Jasvantnagar APMC"
+      ],
+      "Farukhabad": [
+        "Kayamganj APMC",
+        "Mohamadabad APMC"
+      ],
+      "Fatehpur": [
+        "Bindki APMC",
+        "Fatehpur APMC"
+      ],
+      "Ghaziabad": [
+        "Hapur APMC"
+      ],
+      "Ghazipur": [
+        "Jangipura APMC"
+      ],
+      "Gonda": [
+        "Colonelganj APMC",
+        "Nawabganj APMC"
+      ],
+      "Gorakhpur": [
+        "Gorakhpur APMC"
+      ],
+      "Hamirpur": [
+        "Muskara APMC"
+      ],
+      "Hardoi": [
+        "Hardoi APMC",
+        "Madhoganj APMC",
+        "Sandila APMC",
+        "Shahabad(New Mandi) APMC"
+      ],
+      "Hathras": [
+        "Haathras APMC",
+        "Shadabad APMC"
+      ],
+      "Jalaun (Orai)": [
+        "Jalaun APMC",
+        "Madhogarh APMC"
+      ],
+      "Jaunpur": [
+        "Mugrabaadshahpur APMC"
+      ],
+      "Jhansi": [
+        "Chirgaon APMC",
+        "Mauranipur APMC",
+        "Moth APMC"
+      ],
+      "Kannuj": [
+        "Chhibramau APMC",
+        "Kannauj APMC"
+      ],
+      "Kanpur": [
+        "Baripaal APMC",
+        "Choubepur APMC",
+        "Kanpur(Grain) APMC",
+        "Uttaripura APMC"
+      ],
+      "Kanpur Dehat": [
+        "Jhijhank APMC",
+        "Rura APMC"
+      ],
+      "Kasganj": [
+        "Ganj Dundwara APMC",
+        "Kasganj APMC"
+      ],
+      "Khiri (Lakhimpur)": [
+        "Maigalganj APMC"
+      ],
+      "Kushinagar": [
+        "Kushinagar APMC"
+      ],
+      "Lakhimpur": [
+        "Paliakala APMC"
+      ],
+      "Lalitpur": [
+        "Lalitpur APMC"
+      ],
+      "Lucknow": [
+        "Lucknow APMC"
+      ],
+      "Maharajganj": [
+        "Anandnagar APMC",
+        "Nautnava APMC",
+        "Partaval APMC"
+      ],
+      "Mainpuri": [
+        "Ghiraur APMC",
+        "Mainpuri APMC"
+      ],
+      "Mau(Maunathbhanjan)": [
+        "Doharighat APMC"
+      ],
+      "Meerut": [
+        "Meerut APMC",
+        "Sardhana APMC"
+      ],
+      "Pillibhit": [
+        "Puranpur APMC"
+      ],
+      "Pratapgarh": [
+        "Pratapgarh APMC"
+      ],
+      "Prayagraj": [
+        "Ajuha APMC",
+        "Lediyari APMC",
+        "Prayagraj APMC",
+        "Sirsa APMC"
+      ],
+      "Raebarelli": [
+        "Bachranwa APMC",
+        "Jayas APMC",
+        "Lalganj APMC",
+        "Raibareilly APMC",
+        "Salon APMC"
+      ],
+      "Rampur": [
+        "Bilaspur APMC",
+        "Rampur APMC",
+        "Tanda(Rampur) APMC"
+      ],
+      "Saharanpur": [
+        "CHHUTMALPUR APMC",
+        "Deoband APMC",
+        "Rampurmaniharan APMC",
+        "Saharanpur APMC"
+      ],
+      "Sambhal": [
+        "Bhehjoi APMC",
+        "Muradabad APMC",
+        "Sambhal APMC"
+      ],
+      "Sant Kabir Nagar": [
+        "Khalilabad APMC"
+      ],
+      "Shahjahanpur": [
+        "Jalalabad APMC",
+        "Powayan APMC",
+        "Shahjahanpur APMC"
+      ],
+      "Shamli": [
+        "Kairana APMC"
+      ],
+      "Shravasti": [
+        "Bhinga APMC",
+        "Payagpur APMC"
+      ],
+      "Siddharth Nagar": [
+        "Bansi APMC",
+        "Naugarh APMC"
+      ],
+      "Sitapur": [
+        "Hargaon (Laharpur) APMC",
+        "Maholi APMC",
+        "Mehmoodabad APMC",
+        "Sitapur APMC",
+        "Viswan APMC"
+      ],
+      "Unnao": [
+        "Bangarmau APMC",
+        "Purwa APMC",
+        "Unnao APMC"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Banana",
+      "Banana - Green",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Black Gram Dal(Urd Dal)",
+      "Black Gram(Urd Beans)(Whole)",
+      "Bottle gourd",
+      "Brinjal",
+      "Broken Rice",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chili Red",
+      "Colacasia",
+      "Coriander(Leaves)",
+      "Cucumbar(Kheera)",
+      "Field Pea",
+      "Firewood",
+      "Fish",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Gram Raw(Chholia)",
+      "Green Chilli",
+      "Groundnut",
+      "Guava",
+      "Gur(Jaggery)",
+      "Lemon",
+      "Lentil(Masur)(Whole)",
+      "Maize",
+      "Mousambi(Sweet Lime)",
+      "Mustard",
+      "Onion",
+      "Paddy(Basmati)",
+      "Paddy(Common)",
+      "Papaya",
+      "Peas(Dry)",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Rab/Liquid Jaggery/Molasses",
+      "Raddish",
+      "Rice",
+      "Ridgeguard(Tori)",
+      "Sesamum(Sesame,Gingelly,Til)",
+      "Soyabean",
+      "Spinach",
+      "Sweet Potato",
+      "Tomato",
+      "Turnip",
+      "Wheat",
+      "Wood"
+    ]
+  },
+  "Uttarakhand": {
+    "districts": {
+      "Champawat": [
+        "Tanakpur APMC"
+      ],
+      "Dehradoon": [
+        "Chakrata APMC",
+        "Dehradoon APMC",
+        "Rishikesh APMC"
+      ],
+      "Garhwal (Pauri)": [
+        "Kotadwara APMC"
+      ],
+      "Haridwar": [
+        "Haridwar Union APMC",
+        "Lakshar APMC",
+        "Manglaur APMC",
+        "Roorkee APMC"
+      ],
+      "Nanital": [
+        "Ramnagar APMC"
+      ],
+      "Udhamsinghnagar": [
+        "Bazpur APMC",
+        "Jaspur(UC) APMC",
+        "Kashipur APMC",
+        "Khateema APMC",
+        "Nanakmatta APMC",
+        "Rudrapur APMC",
+        "Sitarganj APMC"
+      ]
+    },
+    "commodities": [
+      "Apple",
+      "Banana",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Black Gram(Urd Beans)(Whole)",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Capsicum",
+      "Carrot",
+      "Cauliflower",
+      "Chikoos(Sapota)",
+      "Colacasia",
+      "Cucumbar(Kheera)",
+      "Field Pea",
+      "French Beans(Frasbean)",
+      "Garlic",
+      "Ginger(Green)",
+      "Green Chilli",
+      "Guava",
+      "Indian Beans(Seam)",
+      "Kinnow",
+      "Lemon",
+      "Mousambi(Sweet Lime)",
+      "Onion",
+      "Onion Green",
+      "Orange",
+      "Paddy(Common)",
+      "Papaya",
+      "Pea Pod/Pea Cod/हरी मटर",
+      "Peas Wet",
+      "Pointed gourd(Parval)",
+      "Pomegranate",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Rice",
+      "Sweet Potato",
+      "Tinda",
+      "Tomato",
+      "Water Melon",
+      "Wheat"
+    ]
+  },
+  "West Bengal": {
+    "districts": {
+      "Alipurduar": [
+        "Alipurduar APMC",
+        "Falakata APMC"
+      ],
+      "Bankura": [
+        "Bishnupur(Bankura) APMC",
+        "Khatra APMC"
+      ],
+      "Darjeeling": [
+        "Darjeeling APMC",
+        "Karsiyang(Matigara) APMC",
+        "Siliguri APMC"
+      ],
+      "Malda": [
+        "Samsi APMC"
+      ],
+      "Medinipur(E)": [
+        "Kolaghat APMC"
+      ],
+      "North 24 Parganas": [
+        "Barasat APMC",
+        "Habra APMC"
+      ],
+      "Paschim Bardhaman": [
+        "Durgapur APMC"
+      ],
+      "Puruliya": [
+        "Balarampur APMC",
+        "Purulia APMC"
+      ]
+    },
+    "commodities": [
+      "Banana",
+      "Bhindi(Ladies Finger)",
+      "Bitter gourd",
+      "Black Gram Dal(Urd Dal)",
+      "Bottle gourd",
+      "Brinjal",
+      "Cabbage",
+      "Carrot",
+      "Cucumbar(Kheera)",
+      "Ginger(Green)",
+      "Green Chilli",
+      "Green Gram Dal(Moong Dal)",
+      "Lentil(Masur)(Whole)",
+      "Marigold(loose)",
+      "Masur Dal",
+      "Mustard",
+      "Mustard Oil",
+      "Onion",
+      "Paddy(Fine/Superfine/Grade A)",
+      "Papaya(Raw)",
+      "Potato",
+      "Pumpkin",
+      "Raddish",
+      "Rice",
+      "Rice(Fine/Superfine/Grade A)",
+      "Ridgeguard(Tori)",
+      "Rose(Local)",
+      "Squash(Chappal Kadoo)",
+      "Sweet Pumpkin",
+      "Tomato",
+      "Tube Rose(Loose)",
+      "Wheat"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+# Mandi Vani — .gitignore
+
+# Build output
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# Logs
+*.log
+logs/
+
+# Cache
+cache/
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Distribution
+*.jar
+*.war
+*.ear
+
+# Maven wrapper (kept)
+!.mvn/wrapper/
+
+# Documentation
+PROJECT_DOCUMENTATION.md
+

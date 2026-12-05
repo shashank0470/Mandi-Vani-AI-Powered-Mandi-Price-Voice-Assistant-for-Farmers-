@@ -1,0 +1,16 @@
+services:
+  mandi-vani:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATA_GOV_API_KEY=${DATA_GOV_API_KEY}
+      - MANDI_USE_SAVED_DATA=true
+      - MANDI_AI_PROVIDER=none
+      - SERVER_PORT=8000
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/mandis"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped

@@ -1,0 +1,19 @@
+[
+  { "name": "Nashik", "lat": 20.0110, "lon": 73.7903, "district": "Nashik", "aliases": ["nashik", "nasik", "नाशिक"] },
+  { "name": "Lasalgaon", "lat": 20.1450, "lon": 74.2370, "district": "Nashik", "aliases": ["lasalgaon", "lasalgao", "लासलगाव"] },
+  { "name": "Pune", "lat": 18.5204, "lon": 73.8567, "district": "Pune", "aliases": ["pune", "पुणे"] },
+  { "name": "Ahmednagar", "lat": 19.0948, "lon": 74.7480, "district": "Ahmednagar", "aliases": ["ahmednagar", "ahmadnagar", "अहमदनगर"] },
+  { "name": "Solapur", "lat": 17.6599, "lon": 75.9064, "district": "Solapur", "aliases": ["solapur", "सोलापूर"] },
+  { "name": "Kolhapur", "lat": 16.7050, "lon": 74.2433, "district": "Kolhapur", "aliases": ["kolhapur", "कोल्हापूर"] },
+  { "name": "Jalgaon", "lat": 21.0077, "lon": 75.5626, "district": "Jalgaon", "aliases": ["jalgaon", "जळगाव"] },
+  { "name": "Satara", "lat": 17.6807, "lon": 73.9888, "district": "Satara", "aliases": ["satara", "सातारा"] },
+  { "name": "Mumbai", "lat": 19.0760, "lon": 72.8777, "district": "Mumbai", "aliases": ["mumbai", "बंबई", "मुंबई"] },
+  { "name": "Nagpur", "lat": 21.1458, "lon": 79.0882, "district": "Nagpur", "aliases": ["nagpur", "नागपूर"] },
+  { "name": "Chandrapur", "lat": 19.9615, "lon": 79.2961, "district": "Chandrapur", "aliases": ["chandrapur", "चंद्रपुर"] },
+  { "name": "Sangli", "lat": 16.8524, "lon": 74.5815, "district": "Sangli", "aliases": ["sangli", "सांगली"] },
+  { "name": "Akola", "lat": 20.7004, "lon": 77.0082, "district": "Akola", "aliases": ["akola", "अकोला"] },
+  { "name": "Aurangabad", "lat": 19.8762, "lon": 75.3433, "district": "Chattrapati Sambhajinagar", "aliases": ["aurangabad", "sambhajinagar", "चत्रपति संभाजीनगर"] },
+  { "name": "Ratnagiri", "lat": 16.9902, "lon": 73.3120, "district": "Ratnagiri", "aliases": ["ratnagiri", "रत्नागिरी"] },
+  { "name": "Latur", "lat": 18.4088, "lon": 76.5609, "district": "Latur", "aliases": ["latur", "लातूर"] },
+  { "name": "Amravati", "lat": 20.9284, "lon": 77.7571, "district": "Amravati", "aliases": ["amravati", "अमरावती"] }
+]
